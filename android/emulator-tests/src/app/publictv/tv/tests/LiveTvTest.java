@@ -1,0 +1,111 @@
+package app.publictv.tv.tests;
+
+import android.app.Activity;
+import android.content.Context;
+import android.content.Intent;
+import android.os.*;
+import android.test.InstrumentationTestCase;
+import android.view.KeyEvent;
+import java.io.*;
+import java.lang.reflect.*;
+import java.util.concurrent.Callable;
+import org.json.*;
+
+public final class LiveTvTest extends InstrumentationTestCase {
+    private Context context;
+    private Object store;
+    private String bundled;
+    private Activity activity;
+    protected void setUp() throws Exception {
+        super.setUp(); assertEquals(19,Build.VERSION.SDK_INT);
+        context=getInstrumentation().getTargetContext();
+        context.getSharedPreferences("tv",0).edit().clear().putBoolean("auto_update",false).commit();
+        new File(context.getFilesDir(),"channels.json").delete();
+        new File(context.getFilesDir(),"channels.json.bak").delete();
+        store=Class.forName("app.publictv.tv.CatalogStore").getConstructor(Context.class).newInstance(context);
+        InputStream input=context.getAssets().open("channels.json");ByteArrayOutputStream out=new ByteArrayOutputStream();
+        byte[] b=new byte[8192];int n;while((n=input.read(b))!=-1)out.write(b,0,n);input.close();bundled=out.toString("UTF-8");
+    }
+    protected void tearDown() throws Exception {
+        if(activity!=null)main(() -> {activity.finish();return null;});
+        new File(context.getFilesDir(),"channels.json").delete();
+        new File(context.getFilesDir(),"channels.json.bak").delete();
+        super.tearDown();
+    }
+    static Object field(Object o,String name)throws Exception{Field f=o.getClass().getDeclaredField(name);f.setAccessible(true);return f.get(o);}
+    static Object call(Object o,String name)throws Exception{Method m=o.getClass().getMethod(name);m.setAccessible(true);return m.invoke(o);}
+    private Object main(final Callable<Object> action)throws Exception{
+        final Object[] result=new Object[1];final Exception[] error=new Exception[1];
+        getInstrumentation().runOnMainSync(() -> {try{result[0]=action.call();}catch(Exception e){error[0]=e;}});
+        if(error[0]!=null)throw error[0];return result[0];
+    }
+    private boolean install(String data)throws Exception{return (Boolean)store.getClass().getMethod("install",String.class).invoke(store,data);}
+    private long revision()throws Exception{return (Long)field(call(store,"load"),"revision");}
+    private JSONObject fixture(long revision)throws Exception{
+        JSONObject c=new JSONObject(new JSONObject(bundled).getJSONArray("channels").getJSONObject(0).toString());
+        c.put("id","fixture").put("number",1).put("name","测试 HLS");
+        c.put("streams",new JSONArray()
+                .put(new JSONObject().put("name","失效线路").put("url","http://10.0.2.2:18769/missing.m3u8"))
+                .put(new JSONObject().put("name","测试直播").put("url","http://10.0.2.2:18769/live.m3u8")));
+        return new JSONObject(bundled).put("revision",revision).put("channels",new JSONArray().put(c));
+    }
+    private Activity launch(String name,String channel){
+        Intent i=new Intent().setClassName(context.getPackageName(),context.getPackageName()+"."+name)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra("channel",channel);
+        return getInstrumentation().startActivitySync(i);
+    }
+    private JSONObject playback()throws Exception{
+        return (JSONObject)main(() -> {
+            JSONObject result=new JSONObject().put("failed",field(activity,"failed")).put("line",field(activity,"line"));
+            Object player=field(activity,"player");if(player==null)return result;
+            result.put("state",call(player,"getPlaybackState")).put("position",call(player,"getCurrentPosition"));
+            Object counters=call(player,"getVideoDecoderCounters");
+            result.put("frames",counters==null?0:field(counters,"renderedOutputBufferCount"));return result;
+        });
+    }
+    private JSONObject awaitVideo(long timeout)throws Exception{
+        long end=SystemClock.elapsedRealtime()+timeout;JSONObject last=null;
+        while(SystemClock.elapsedRealtime()<end){
+            last=playback();if(last.optInt("state")==3 && last.optInt("frames")>8 && last.optLong("position")>500)return last;
+            if(last.optBoolean("failed"))fail(last.toString());
+            SystemClock.sleep(500);
+        }fail("No decoded video: "+last);return null;
+    }
+    public void testCatalogAtomicUpdateAndRecovery()throws Exception{
+        long original=revision();JSONObject valid=fixture(original+1);
+        assertTrue(install(valid.toString()));assertEquals(original+1,revision());assertFalse(install(valid.toString()));
+        String[] bad={"{broken",new JSONObject(bundled).put("revision",original+2).put("channels",new JSONArray()).toString(),
+                new JSONObject(valid.toString()).put("schema_version",2).put("revision",original+2).toString(),
+                new JSONObject(valid.toString()).put("min_app_version",999).put("revision",original+2).toString(),
+                new JSONObject(valid.toString()).put("revision",original).toString()};
+        for(String json:bad){try{install(json);fail("Invalid catalog accepted");}catch(InvocationTargetException expected){}assertEquals(original+1,revision());}
+        try(FileOutputStream out=new FileOutputStream(new File(context.getFilesDir(),"channels.json"))){out.write("{broken".getBytes("UTF-8"));}
+        assertEquals("corrupt cache falls back to APK",original,revision());
+    }
+    public void testHlsFallbackLifecycleAndRemote()throws Exception{
+        install(fixture(revision()+100).toString());
+        activity=launch("PlayerActivity","fixture");
+        JSONObject first=awaitVideo(90000);assertEquals(1,first.getInt("line"));
+        getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_MENU);getInstrumentation().waitForIdleSync();
+        getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_BACK);
+        main(() -> {getInstrumentation().callActivityOnPause(activity);return null;});
+        assertNull(main(() -> field(activity,"player")));
+        main(() -> {getInstrumentation().callActivityOnResume(activity);return null;});
+        JSONObject second=awaitVideo(60000);assertTrue(second.getInt("frames")>8);
+        android.util.Log.i("PublicTvTests","PASS fallback and lifecycle "+second);
+    }
+    public void testLiveCgtnDecodes()throws Exception{
+        activity=launch("PlayerActivity","cgtn");
+        JSONObject result=awaitVideo(90000);
+        android.util.Log.i("PublicTvTests","PASS CGTN public stream "+result);
+    }
+    public void testLiveLocalChannelDecodes()throws Exception{
+        activity=launch("PlayerActivity","dongguan");
+        JSONObject result=awaitVideo(90000);
+        android.util.Log.i("PublicTvTests","PASS Dongguan public stream "+result);
+    }
+    public void testGithubTlsUpdate()throws Exception{
+        call(store,"update");assertTrue(context.getSharedPreferences("tv",0).getLong("checked_at",0)>0);
+        assertTrue(revision()>=new JSONObject(bundled).getLong("revision"));
+    }
+}

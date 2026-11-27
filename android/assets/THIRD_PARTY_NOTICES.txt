@@ -1,0 +1,24 @@
+Kanju TV personal build
+
+Video source adapted from https://github.com/z2004y/source
+Upstream commit: 6f856e5cf079f2a07ef7147dd8408d559dc59e41
+Original author/project: z2004y/source (Kanju / 看剧AI)
+The original repository provides video source client code, not an Android app.
+This APK embeds an adapted Java source client and a new TV user interface.
+No media files are bundled.
+
+ExoPlayer 2.19.1: Copyright The Android Open Source Project.
+https://github.com/google/ExoPlayer — Apache License 2.0.
+AndroidX libraries: Copyright The Android Open Source Project — Apache License 2.0.
+Guava 31.1-android and failureaccess: Copyright Google LLC — Apache License 2.0.
+Additional annotation packages retain their upstream notices in dependency archives.
+See deps/resolved.json and the preserved Maven POM files for exact dependency versions.
+
+Supplementary public root certificates:
+ISRG Root X1: https://letsencrypt.org/certs/isrgrootx1.pem
+GTS Root R1-R4: https://pki.goog/repository/
+Certificate and hostname verification remain enabled.
+
+Conscrypt 2.5.2: Copyright The Conscrypt Authors, Apache License 2.0.
+https://github.com/google/conscrypt
+Includes BoringSSL; third-party notices are preserved in the conscrypt AAR.

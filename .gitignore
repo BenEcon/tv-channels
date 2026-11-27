@@ -1,0 +1,11 @@
+.DS_Store
+.tooling/
+research/
+dist/
+**/build/
+**/deps/
+**/.signing/
+**/__pycache__/
+*.pyc
+health.json
+!reports/health.json

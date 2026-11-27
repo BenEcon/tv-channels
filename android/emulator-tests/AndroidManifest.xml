@@ -1,0 +1,5 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.publictv.tv.tests">
+    <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="28"/>
+    <application android:label="Public TV tests"><uses-library android:name="android.test.runner"/></application>
+    <instrumentation android:name="android.test.InstrumentationTestRunner" android:targetPackage="app.publictv.tv"/>
+</manifest>

@@ -1,0 +1,1812 @@
+{
+  "checked_at": "2026-11-27T15:39:22.235351+00:00",
+  "results": [
+    {
+      "channel": "extra24",
+      "name": "CCTV-4 欧洲",
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 0,
+            "height": 0
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 0,
+            "height": 0
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-27",
+      "name": "CGTN Arabic (1080p)",
+      "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-26",
+      "name": "CGTN (1080p)",
+      "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 640,
+                "height": 360
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 320,
+                "height": 180
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 320,
+            "height": 180
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-28",
+      "name": "CGTN French (1080p)",
+      "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-29",
+      "name": "CGTN Global Biz (1080p)",
+      "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index_6.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 896,
+                "height": 504
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 640,
+                "height": 360
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 896,
+            "height": 504
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-30",
+      "name": "CGTN Russian (1080p)",
+      "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-31",
+      "name": "CGTN Spanish (1080p)",
+      "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-32",
+      "name": "Chifeng Comprehensive News Chanel",
+      "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-35",
+      "name": "Dongguan Comprehensive News Channel",
+      "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-33",
+      "name": "China Travel (1080p)",
+      "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_1.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 896,
+                "height": 504
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 640,
+                "height": 360
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 896,
+            "height": 504
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-49",
+      "name": "Lanzhou Culture & Tourism Channel",
+      "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-48",
+      "name": "Lanzhou Comprehensive News Channel",
+      "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-51",
+      "name": "Nei Monggol TV (1080i) [Not 24/7]",
+      "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-52",
+      "name": "Nei Monggol TV 2 Mongolian Culture Channel (1080i) [Not 24/7]",
+      "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-34",
+      "name": "Discovering China (1080p)",
+      "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_5.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 896,
+                "height": 504
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          },
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 640,
+                "height": 360
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 896,
+            "height": 504
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          },
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 640,
+            "height": 360
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-57",
+      "name": "Yichang Sanxia Travel & Life Channel",
+      "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-37",
+      "name": "Guangzhou TV",
+      "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-59",
+      "name": "上虞1新闻综合 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-60",
+      "name": "上虞3新商都 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-62",
+      "name": "之江纪录",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-61",
+      "name": "上虞經濟文化 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-63",
+      "name": "余姚姚江文化 (576p)",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 720,
+                "height": 576
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 720,
+            "height": 576
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-64",
+      "name": "余姚新闻综合 (576p)",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-66",
+      "name": "新昌休闲影视 (1080p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-65",
+      "name": "嵊州综合 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-67",
+      "name": "新昌新聞綜合 (1080p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-56",
+      "name": "Yichang Sanxia General Channel",
+      "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-71",
+      "name": "浙江教科",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-70",
+      "name": "浙江国际",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-72",
+      "name": "浙江新闻",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-58",
+      "name": "Zhejiang TV International",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-74",
+      "name": "浙江经济",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-75",
+      "name": "浙江钱江",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-73",
+      "name": "浙江民生",
+      "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-76",
+      "name": "萧山新闻综合 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-78",
+      "name": "餘姚姚江文化 (576p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1920,
+            "height": 1080
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    },
+    {
+      "channel": "candidate-77",
+      "name": "蕭山生活頻道 (720p) [Not 24/7]",
+      "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "ok": true,
+      "bytes": 32768,
+      "playlist": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+      "probe": {
+        "programs": [
+          {
+            "streams": [
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              }
+            ]
+          }
+        ],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ]
+      }
+    }
+  ],
+  "corrections": [
+    "Removed community entry labeled CCTV-1: captured station logo was Huayuan General, not CCTV-1.",
+    "Excluded Hebei candidate: only 3840x2160 rendition."
+  ]
+}

@@ -1,0 +1,662 @@
+{
+  "schema_version": 1,
+  "min_app_version": 1,
+  "revision": 1,
+  "updated_at": "2026-11-27T16:03:11.438029+00:00",
+  "channels": [
+    {
+      "id": "cctv4-europe",
+      "number": 1,
+      "name": "CCTV-4 中文国际欧洲",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctveurope/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "CCTV-4 欧洲版，公开 Redge CDN 线路。已核对实际台标；不是国内亚洲版，节目编排有差异。",
+      "streams": [
+        {
+          "name": "欧洲公开线路",
+          "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:54:17.954602+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn",
+      "number": 2,
+      "name": "CGTN 英语",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://www.cgtn.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-ar",
+      "number": 3,
+      "name": "CGTN 阿拉伯语",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://arabic.cgtn.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-fr",
+      "number": 4,
+      "name": "CGTN 法语",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://francais.cgtn.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-ru",
+      "number": 5,
+      "name": "CGTN 俄语",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://russian.cgtn.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-es",
+      "number": 6,
+      "name": "CGTN 西班牙语",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://espanol.cgtn.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "cgtn-biz",
+      "number": 7,
+      "name": "CGTN 环球财经",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://www.cctvplus.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "china-travel",
+      "number": 8,
+      "name": "China Travel",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://www.cctvplus.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "discovering-china",
+      "number": 9,
+      "name": "Discovering China",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://www.cctvplus.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "nmtv",
+      "number": 10,
+      "name": "内蒙古卫视",
+      "group": "卫视",
+      "region": "内蒙古",
+      "source": "https://www.nmtv.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "nmtv-mn",
+      "number": 11,
+      "name": "内蒙古蒙语文化",
+      "group": "地方台",
+      "region": "内蒙古",
+      "source": "https://www.nmtv.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "chifeng",
+      "number": 12,
+      "name": "赤峰新闻综合",
+      "group": "地方台",
+      "region": "内蒙古",
+      "source": "https://www.nmtv.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dongguan",
+      "number": 13,
+      "name": "东莞新闻综合",
+      "group": "地方台",
+      "region": "广东",
+      "source": "https://www.sun0769.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "guangzhou",
+      "number": 14,
+      "name": "广州综合",
+      "group": "地方台",
+      "region": "广东",
+      "source": "https://www.gztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "lanzhou-news",
+      "number": 15,
+      "name": "兰州新闻综合",
+      "group": "地方台",
+      "region": "甘肃",
+      "source": "https://www.lzr.com.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "lanzhou-culture",
+      "number": 16,
+      "name": "兰州文旅",
+      "group": "地方台",
+      "region": "甘肃",
+      "source": "https://www.lzr.com.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yichang-general",
+      "number": 17,
+      "name": "宜昌三峡综合",
+      "group": "地方台",
+      "region": "湖北",
+      "source": "https://www.ycrmt.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yichang-life",
+      "number": 18,
+      "name": "宜昌三峡文旅生活",
+      "group": "地方台",
+      "region": "湖北",
+      "source": "https://www.ycrmt.cn/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-qianjiang",
+      "number": 19,
+      "name": "浙江钱江",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-economy",
+      "number": 20,
+      "name": "浙江经济",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-education",
+      "number": 21,
+      "name": "浙江教科",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-life",
+      "number": 22,
+      "name": "浙江民生",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-news",
+      "number": 23,
+      "name": "浙江新闻",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-international",
+      "number": 24,
+      "name": "浙江国际",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        },
+        {
+          "name": "公开线路 2",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "zj-documentary",
+      "number": 25,
+      "name": "之江纪录",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shangyu-news",
+      "number": 26,
+      "name": "上虞新闻综合",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shangyu-economy",
+      "number": 27,
+      "name": "上虞经济文化",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shangyu-business",
+      "number": 28,
+      "name": "上虞新商都",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yuyao-news",
+      "number": 29,
+      "name": "余姚新闻综合",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yuyao-culture",
+      "number": 30,
+      "name": "余姚姚江文化",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "yuyao-life",
+      "number": 31,
+      "name": "余姚生活",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xinchang-news",
+      "number": 32,
+      "name": "新昌新闻综合",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xinchang-film",
+      "number": 33,
+      "name": "新昌休闲影视",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "shengzhou",
+      "number": 34,
+      "name": "嵊州综合",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xiaoshan-news",
+      "number": 35,
+      "name": "萧山新闻综合",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    },
+    {
+      "id": "xiaoshan-life",
+      "number": 36,
+      "name": "萧山生活",
+      "group": "地方台",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
+      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
+      "streams": [
+        {
+          "name": "公开线路 1",
+          "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+        }
+      ]
+    }
+  ]
+}
