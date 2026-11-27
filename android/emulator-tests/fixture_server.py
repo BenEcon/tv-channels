@@ -16,10 +16,11 @@ started = time.monotonic()
 class Handler(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/live.m3u8":
-            seq = int((time.monotonic() - started) / 4)
-            data = ("#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:4\n"
+            seq = int((time.monotonic() - started) / 2)
+            data = ("#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:2\n"
                     + f"#EXT-X-MEDIA-SEQUENCE:{seq}\n"
-                    + "".join(f"#EXT-X-DISCONTINUITY\n#EXTINF:4.0,\n/segment-{i}.ts\n" for i in range(seq,seq+4))).encode()
+                    + f"#EXT-X-DISCONTINUITY-SEQUENCE:{seq}\n"
+                    + "".join(f"#EXT-X-DISCONTINUITY\n#EXTINF:2.0,\n/segment-{i}.ts\n" for i in range(seq,seq+8))).encode()
             mime = "application/vnd.apple.mpegurl"
         elif self.path.startswith("/segment-") and self.path.endswith(".ts"):
             try: data = segments[int(self.path[9:-3]) % len(segments)].read_bytes()

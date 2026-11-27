@@ -53,15 +53,18 @@ public final class CatalogStore {
         String primary = prefs().getString("catalog_url", DEFAULT_URL);
         List<String> urls = new ArrayList<String>(); urls.add(primary);
         if (DEFAULT_URL.equals(primary)) urls.add(MIRROR_URL);
-        Exception last = null;
+        StringBuilder errors = new StringBuilder();
         for (String url : urls) {
             try {
                 boolean changed = install(download(url));
                 prefs().edit().putLong("checked_at", System.currentTimeMillis()).apply();
                 return changed;
-            } catch (Exception e) { last = e; }
+            } catch (Exception e) {
+                if (errors.length()>0) errors.append("；");
+                errors.append(new URL(url).getHost()).append(": ").append(e.getMessage());
+            }
         }
-        throw last == null ? new IOException("更新失败") : last;
+        throw new IOException(errors.toString());
     }
     public static String download(String address) throws Exception {
         String url = Catalog.url(address, true);

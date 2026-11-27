@@ -30,6 +30,7 @@ public final class LiveTvTest extends InstrumentationTestCase {
         if(activity!=null)main(() -> {activity.finish();return null;});
         new File(context.getFilesDir(),"channels.json").delete();
         new File(context.getFilesDir(),"channels.json.bak").delete();
+        context.getSharedPreferences("tv",0).edit().clear().commit();
         super.tearDown();
     }
     static Object field(Object o,String name)throws Exception{Field f=o.getClass().getDeclaredField(name);f.setAccessible(true);return f.get(o);}
@@ -56,7 +57,8 @@ public final class LiveTvTest extends InstrumentationTestCase {
     }
     private JSONObject playback()throws Exception{
         return (JSONObject)main(() -> {
-            JSONObject result=new JSONObject().put("failed",field(activity,"failed")).put("line",field(activity,"line"));
+            JSONObject result=new JSONObject().put("failed",field(activity,"failed")).put("line",field(activity,"line"))
+                    .put("status",((android.widget.TextView)field(activity,"status")).getText());
             Object player=field(activity,"player");if(player==null)return result;
             result.put("state",call(player,"getPlaybackState")).put("position",call(player,"getCurrentPosition"));
             Object counters=call(player,"getVideoDecoderCounters");
@@ -104,8 +106,34 @@ public final class LiveTvTest extends InstrumentationTestCase {
         JSONObject result=awaitVideo(90000);
         android.util.Log.i("PublicTvTests","PASS Dongguan public stream "+result);
     }
+    public void testLiveCctvDecodes()throws Exception{
+        activity=launch("PlayerActivity","cctv4-europe");
+        JSONObject result=awaitVideo(90000);
+        android.util.Log.i("PublicTvTests","PASS CCTV4 public stream "+result);
+    }
+    public void testMirrorTlsUpdate()throws Exception{
+        context.getSharedPreferences("tv",0).edit().putString("catalog_url",
+                "https://cdn.jsdelivr.net/gh/BenEcon/tv-channels@main/channels.json").commit();
+        call(store,"update");
+        assertTrue(context.getSharedPreferences("tv",0).getLong("checked_at",0)>0);
+    }
     public void testGithubTlsUpdate()throws Exception{
         call(store,"update");assertTrue(context.getSharedPreferences("tv",0).getLong("checked_at",0)>0);
         assertTrue(revision()>=new JSONObject(bundled).getLong("revision"));
+        android.util.Log.i("PublicTvTests","PASS GitHub update bundled="+new JSONObject(bundled).getLong("revision")+" active="+revision());
+        if(revision()>new JSONObject(bundled).getLong("revision"))assertTrue(new File(context.getFilesDir(),"channels.json").exists());
+    }
+    public void testFavoritePersistsAndNavigation()throws Exception{
+        store.getClass().getMethod("toggleFavorite",String.class).invoke(store,"cgtn");
+        Object reopened=store.getClass().getConstructor(Context.class).newInstance(context);
+        assertEquals(Boolean.TRUE,reopened.getClass().getMethod("favorite",String.class).invoke(reopened,"cgtn"));
+        activity=launch("MainActivity","");
+        main(() -> {
+            android.widget.GridView grid=(android.widget.GridView)field(activity,"grid");
+            grid.requestFocus();return null;
+        });
+        getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_RIGHT);
+        getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_DOWN);
+        assertTrue((Integer)main(() -> ((android.widget.GridView)field(activity,"grid")).getSelectedItemPosition())>0);
     }
 }

@@ -59,7 +59,8 @@ public final class PlayerActivity extends Activity {
         surface=new SurfaceView(this); root.addView(surface,new FrameLayout.LayoutParams(-1,-1,Gravity.CENTER));
         overlay=TvUi.vertical(this); overlay.setBackgroundColor(0xE6102033); overlay.setPadding(dp(28),dp(18),dp(28),dp(18));
         title=TvUi.text(this,"正在打开频道…",26,TvUi.TEXT); title.setTypeface(null,1); overlay.addView(title);
-        status=TvUi.text(this,"",16,TvUi.ACCENT); overlay.addView(status,new LinearLayout.LayoutParams(-1,dp(36)));
+        status=TvUi.text(this,"",16,TvUi.ACCENT); status.setMinHeight(dp(36)); status.setMaxLines(3);
+        overlay.addView(status,new LinearLayout.LayoutParams(-1,-2));
         hint=TvUi.text(this,"↑↓ 换台    确定 频道列表    ←→ 切换线路    菜单 收藏/画质    返回 频道首页",12,TvUi.MUTED);
         overlay.addView(hint); root.addView(overlay,new FrameLayout.LayoutParams(-1,-2,Gravity.BOTTOM));
         root.addOnLayoutChangeListener((v,l,t,r,b,ol,ot,or,ob) -> resize());
@@ -137,7 +138,12 @@ public final class PlayerActivity extends Activity {
                 } else if (state==Player.STATE_ENDED) fail("直播已结束");
             }
             public void onPlayerError(PlaybackException error) {
-                if (!switching && foreground) fail("播放失败 · "+error.getErrorCodeName());
+                if (!switching && foreground) {
+                    String reason=error.errorCode>=4000 && error.errorCode<5000
+                            ? "电视解码器无法播放此格式，请换频道或线路"
+                            : "播放失败 · "+error.getErrorCodeName();
+                    fail(reason);
+                }
             }
             public void onVideoSizeChanged(VideoSize size) {
                 if (size.height>0 && size.width>0) { aspect=size.width*size.pixelWidthHeightRatio/size.height; resize(); }

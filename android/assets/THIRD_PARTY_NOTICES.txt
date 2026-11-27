@@ -1,11 +1,9 @@
-Kanju TV personal build
+Public TV / 看电视
 
-Video source adapted from https://github.com/z2004y/source
-Upstream commit: 6f856e5cf079f2a07ef7147dd8408d559dc59e41
-Original author/project: z2004y/source (Kanju / 看剧AI)
-The original repository provides video source client code, not an Android app.
-This APK embeds an adapted Java source client and a new TV user interface.
-No media files are bundled.
+Original application code: MIT License, copyright 2026 BenEcon.
+The catalog was curated with reference to https://github.com/iptv-org/iptv
+(CC0 factual metadata). Station and program rights remain with their owners.
+No media files, accounts, or private tokens are bundled.
 
 ExoPlayer 2.19.1: Copyright The Android Open Source Project.
 https://github.com/google/ExoPlayer — Apache License 2.0.
@@ -17,6 +15,9 @@ See deps/resolved.json and the preserved Maven POM files for exact dependency ve
 Supplementary public root certificates:
 ISRG Root X1: https://letsencrypt.org/certs/isrgrootx1.pem
 GTS Root R1-R4: https://pki.goog/repository/
+USERTrust RSA Certification Authority: https://www.sectigo.com/knowledge-base/detail/Sectigo-Root-Certificates/kA03l000000GUxX
+Public root copied from the host's verified /etc/ssl/cert.pem trust bundle.
+SHA-256: e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2
 Certificate and hostname verification remain enabled.
 
 Conscrypt 2.5.2: Copyright The Conscrypt Authors, Apache License 2.0.
