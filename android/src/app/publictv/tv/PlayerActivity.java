@@ -38,7 +38,9 @@ public final class PlayerActivity extends Activity {
     private final Runnable start = () -> { if (foreground && tlsReady) startLine(); };
     private final Runnable numberCommit = () -> {
         String requested=digits; digits="";
-        for (int i=0;i<catalog.channels.size();i++) if (String.valueOf(catalog.channels.get(i).number).equals(requested)) { select(i); return; }
+        if(requested.isEmpty())return;
+        int number=Integer.parseInt(requested);
+        for (int i=0;i<catalog.channels.size();i++) if (catalog.channels.get(i).number==number) { select(i); return; }
         show("没有编号 "+requested+" 的频道"); main.postDelayed(hide,3000);
     };
     private final Runnable tick = new Runnable() {

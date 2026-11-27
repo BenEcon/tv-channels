@@ -61,7 +61,15 @@ public final class LiveTvTest extends InstrumentationTestCase {
                     .put("status",((android.widget.TextView)field(activity,"status")).getText());
             Object player=field(activity,"player");if(player==null)return result;
             result.put("state",call(player,"getPlaybackState")).put("position",call(player,"getCurrentPosition"));
+            Object timeline=call(player,"getCurrentTimeline");
+            Class<?> windowClass=Class.forName("com.google.android.exoplayer2.Timeline$Window");
+            Object window=windowClass.newInstance();
+            Method getWindow=timeline.getClass().getMethod("getWindow",int.class,windowClass);getWindow.setAccessible(true);
+            getWindow.invoke(timeline,((Number)call(player,"getCurrentMediaItemIndex")).intValue(),window);
+            long windowStart=((Number)windowClass.getField("windowStartTimeMs").get(window)).longValue();
+            result.put("absolutePosition",windowStart+result.getLong("position"));
             Object counters=call(player,"getVideoDecoderCounters");
+            if(counters!=null)call(counters,"ensureUpdated");
             result.put("frames",counters==null?0:field(counters,"renderedOutputBufferCount"));return result;
         });
     }
@@ -88,6 +96,15 @@ public final class LiveTvTest extends InstrumentationTestCase {
         install(fixture(revision()+100).toString());
         activity=launch("PlayerActivity","fixture");
         JSONObject first=awaitVideo(90000);assertEquals(1,first.getInt("line"));
+        long end=SystemClock.elapsedRealtime()+30000;
+        JSONObject continued=first;
+        while(SystemClock.elapsedRealtime()<end) {
+            SystemClock.sleep(1000);continued=playback();
+            if(continued.optInt("frames")>=first.getInt("frames")+5 && continued.optLong("absolutePosition")>first.getLong("absolutePosition")+1000)break;
+        }
+        assertTrue("decoded frames must continue: "+first+" -> "+continued,continued.optInt("frames")>=first.getInt("frames")+5);
+        assertTrue("absolute live clock must advance: "+continued,continued.optLong("absolutePosition")>first.getLong("absolutePosition")+1000);
+        android.util.Log.i("PublicTvTests","Continuous frames "+first+" -> "+continued);
         getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_MENU);getInstrumentation().waitForIdleSync();
         getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_BACK);
         main(() -> {getInstrumentation().callActivityOnPause(activity);return null;});

@@ -1,0 +1,21 @@
+
+app.publictv.tv.tests.LiveTvTest:
+Failure in testLiveCctvDecodes:
+junit.framework.AssertionFailedError: {"position":26000,"state":1,"line":0,"frames":0,"absolutePosition":1795799306080,"status":"电视解码器无法播放此格式，请换频道或线路\n本台线路暂不可用；上下换台，菜单键可重试或查看来源。","failed":true}
+	at app.publictv.tv.tests.LiveTvTest.awaitVideo(LiveTvTest.java:80)
+	at app.publictv.tv.tests.LiveTvTest.testLiveCctvDecodes(LiveTvTest.java:128)
+	at java.lang.reflect.Method.invokeNative(Native Method)
+	at android.test.InstrumentationTestCase.runMethod(InstrumentationTestCase.java:214)
+	at android.test.InstrumentationTestCase.runTest(InstrumentationTestCase.java:199)
+	at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:191)
+	at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:176)
+	at android.test.InstrumentationTestRunner.onStart(InstrumentationTestRunner.java:554)
+	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:1701)
+
+Test results for InstrumentationTestRunner=.F
+Time: 30.901
+
+FAILURES!!!
+Tests run: 1,  Failures: 1,  Errors: 0
+
+

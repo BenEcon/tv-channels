@@ -38,9 +38,22 @@ public final class NetCompat extends SSLSocketFactory {
         InputStream input = context.getAssets().open("extra-ca.pem");
         try {
             int i = 0;
-            for (Certificate cert : CertificateFactory.getInstance("X.509").generateCertificates(input)) {
+            // KitKat's provider can stop after the first PEM certificate when a bundle
+            // contains comments/separators. Parse each block explicitly.
+            java.io.ByteArrayOutputStream bytes = new java.io.ByteArrayOutputStream();
+            byte[] buffer = new byte[8192]; int count;
+            while ((count = input.read(buffer)) != -1) bytes.write(buffer, 0, count);
+            java.util.regex.Matcher matcher = java.util.regex.Pattern.compile(
+                    "-----BEGIN CERTIFICATE-----.*?-----END CERTIFICATE-----",
+                    java.util.regex.Pattern.DOTALL).matcher(bytes.toString("UTF-8"));
+            CertificateFactory factory = CertificateFactory.getInstance("X.509");
+            while (matcher.find()) {
+                Certificate cert = factory.generateCertificate(new java.io.ByteArrayInputStream(
+                        matcher.group().getBytes("US-ASCII")));
                 roots.setCertificateEntry("modern-public-root-" + (++i), cert);
             }
+            if (i < 100) throw new IllegalStateException("内置公开证书库不完整");
+            android.util.Log.i("PublicTvTLS", "Loaded public trust roots: " + i);
         } finally { input.close(); }
         TrustManagerFactory bundled = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
         bundled.init(roots);
@@ -61,7 +74,15 @@ public final class NetCompat extends SSLSocketFactory {
                 try { systemTrust.checkServerTrusted(chain, auth); }
                 catch (CertificateException original) {
                     try { bundleTrust.checkServerTrusted(chain, auth); }
-                    catch (CertificateException rejected) { throw original; }
+                    catch (CertificateException rejected) {
+                        // Public certificate names help diagnose CDN chain changes on old firmware.
+                        for (X509Certificate certificate : chain) {
+                            android.util.Log.w("PublicTvTLS", "Rejected certificate: "
+                                    + certificate.getSubjectX500Principal() + " issuer="
+                                    + certificate.getIssuerX500Principal());
+                        }
+                        throw original;
+                    }
                 }
             }
         };

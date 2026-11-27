@@ -12,12 +12,10 @@ Guava 31.1-android and failureaccess: Copyright Google LLC — Apache License 2.
 Additional annotation packages retain their upstream notices in dependency archives.
 See deps/resolved.json and the preserved Maven POM files for exact dependency versions.
 
-Supplementary public root certificates:
-ISRG Root X1: https://letsencrypt.org/certs/isrgrootx1.pem
-GTS Root R1-R4: https://pki.goog/repository/
-USERTrust RSA Certification Authority: https://www.sectigo.com/knowledge-base/detail/Sectigo-Root-Certificates/kA03l000000GUxX
-Public root copied from the host's verified /etc/ssl/cert.pem trust bundle.
-SHA-256: e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2
+Supplementary public roots: Mozilla CA bundle, 118 root certificates.
+Source: https://curl.se/ca/cacert.pem (Mozilla CA data, 2026-11-05).
+Verified against https://curl.se/ca/cacert.pem.sha256:
+427c064216761a1e72a8b30f0d954d08cb6e4435a82091fb865afd20c8497285
 Certificate and hostname verification remain enabled.
 
 Conscrypt 2.5.2: Copyright The Conscrypt Authors, Apache License 2.0.

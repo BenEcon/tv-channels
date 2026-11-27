@@ -5,5 +5,11 @@
     public *** getVideoFormat(...);
     public *** getPlaybackState(...);
     public *** isPlaying(...);
+    public *** getCurrentTimeline(...);
+    public *** getCurrentMediaItemIndex(...);
 }
 -keep class com.google.android.exoplayer2.decoder.DecoderCounters { *; }
+-keep class com.google.android.exoplayer2.Timeline** { *; }
+-keep class com.google.android.exoplayer2.source.SinglePeriodTimeline { *; }
+-keep class com.google.android.exoplayer2.PlaylistTimeline { *; }
+-keep class com.google.android.exoplayer2.AbstractConcatenatedTimeline { *; }

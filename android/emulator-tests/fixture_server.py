@@ -1,36 +1,42 @@
 #!/usr/bin/env python3
-"""Local, moving HLS fixture. Run with --media pointing to generated api19-low.*."""
+"""Continuous H.264 Baseline HLS; --with-audio adds AAC for an audio-capable VM."""
 import argparse
+import functools
 import http.server
 import pathlib
+import signal
+import subprocess
+import tempfile
 import time
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--media", type=pathlib.Path, required=True)
-args = parser.parse_args()
-segments = sorted(args.media.glob("low-*.ts"))
-assert len(segments) >= 4, "Need at least four H.264/AAC MPEG-TS fixtures"
-started = time.monotonic()
 
-
-class Handler(http.server.BaseHTTPRequestHandler):
-    def do_GET(self):
-        if self.path == "/live.m3u8":
-            seq = int((time.monotonic() - started) / 2)
-            data = ("#EXTM3U\n#EXT-X-VERSION:3\n#EXT-X-TARGETDURATION:2\n"
-                    + f"#EXT-X-MEDIA-SEQUENCE:{seq}\n"
-                    + f"#EXT-X-DISCONTINUITY-SEQUENCE:{seq}\n"
-                    + "".join(f"#EXT-X-DISCONTINUITY\n#EXTINF:2.0,\n/segment-{i}.ts\n" for i in range(seq,seq+8))).encode()
-            mime = "application/vnd.apple.mpegurl"
-        elif self.path.startswith("/segment-") and self.path.endswith(".ts"):
-            try: data = segments[int(self.path[9:-3]) % len(segments)].read_bytes()
-            except (ValueError, IndexError): self.send_error(404); return
-            mime = "video/mp2t"
-        else:
-            self.send_error(404); return
-        self.send_response(200); self.send_header("Content-Type",mime)
-        self.send_header("Content-Length",str(len(data))); self.end_headers(); self.wfile.write(data)
+class Handler(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args): pass
 
 
-http.server.ThreadingHTTPServer(("127.0.0.1",18769),Handler).serve_forever()
+def stop(*args): raise KeyboardInterrupt()
+
+
+signal.signal(signal.SIGTERM,stop)
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--with-audio",action="store_true")
+args=parser.parse_args()
+with tempfile.TemporaryDirectory(prefix="publictv-hls-") as folder:
+    command=["ffmpeg","-hide_banner","-loglevel","error","-re","-f","lavfi","-i","testsrc2=size=320x180:rate=12"]
+    if args.with_audio: command+=["-re","-f","lavfi","-i","sine=frequency=440:sample_rate=44100"]
+    command += [
+        "-c:v","libx264","-preset","ultrafast","-profile:v","baseline","-pix_fmt","yuv420p",
+        "-b:v","300k","-g","24","-keyint_min","24","-sc_threshold","0",
+        "-c:a","aac","-b:a","64k","-f","hls","-hls_time","2","-hls_list_size","16",
+        "-hls_delete_threshold","16","-hls_flags","delete_segments+independent_segments+program_date_time",
+        str(pathlib.Path(folder)/"live.m3u8")]
+    ffmpeg=subprocess.Popen(command)
+    server=http.server.ThreadingHTTPServer(("127.0.0.1",18769),functools.partial(Handler,directory=folder))
+    try:
+        time.sleep(5)
+        if ffmpeg.poll() is not None: raise RuntimeError("ffmpeg stopped")
+        server.serve_forever()
+    except KeyboardInterrupt:
+        pass
+    finally:
+        server.server_close();ffmpeg.terminate();ffmpeg.wait(timeout=10)
