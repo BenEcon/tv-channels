@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "min_app_version": 1,
-  "revision": 3,
-  "updated_at": "2026-11-28T00:33:28.151937+00:00",
+  "revision": 4,
+  "updated_at": "2026-11-28T10:00:14.296016+00:00",
   "channels": [
     {
       "id": "cctv1",
@@ -986,6 +986,12 @@
       "name": "CCTV-4 中文国际亚洲",
       "url": "https://tv.cctv.com/live/cctv4/",
       "aliases": "中央四台 央视4套"
+    },
+    {
+      "id": "web-cctv5",
+      "name": "CCTV-5 体育（官网）",
+      "url": "https://tv.cctv.com/live/cctv5/",
+      "aliases": "中央五台 央视5套 CCTV5 体育"
     },
     {
       "id": "web-cctv7",
