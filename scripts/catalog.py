@@ -38,6 +38,7 @@ def validate(data):
         assert channel["number"] not in numbers, "Duplicate channel number"
         numbers.add(channel["number"]); url(channel["source"])
         assert len(channel.get("note","")) <= 400, "Note too long"
+        assert isinstance(channel.get("aliases", ""), str) and len(channel.get("aliases", "")) <= 160, "Invalid aliases"
         assert isinstance(channel["streams"],list) and 0 < len(channel["streams"]) <= 8, "Invalid stream count"
         seen = set()
         for stream in channel["streams"]:
@@ -47,6 +48,18 @@ def validate(data):
             for key,value in stream.get("headers",{}).items():
                 assert key in ("User-Agent","Referer","Origin"), "Unsupported header"
                 assert isinstance(value,str) and len(value)<=1024 and "\r" not in value and "\n" not in value, "Unsafe header"
+    web_channels = data.get("web_channels", [])
+    assert isinstance(web_channels, list) and len(web_channels) <= 100, "Invalid official entry count"
+    for channel in web_channels:
+        text(channel, "id", 64); text(channel, "name", 80)
+        assert re.fullmatch(r"web-[a-z0-9-]+", channel["id"]), "Invalid official entry ID"
+        assert channel["id"] not in ids, "Duplicate ID"
+        ids.add(channel["id"])
+        url(channel["url"])
+        parsed = urllib.parse.urlsplit(channel["url"])
+        assert parsed.scheme == "https" and parsed.hostname == "tv.cctv.com" and parsed.port is None, "Unofficial website"
+        assert not parsed.query and re.fullmatch(r"/live/[a-z0-9]+/", parsed.path), "Invalid official live page"
+        assert isinstance(channel.get("aliases", ""), str) and len(channel.get("aliases", "")) <= 160, "Invalid aliases"
     return data
 
 

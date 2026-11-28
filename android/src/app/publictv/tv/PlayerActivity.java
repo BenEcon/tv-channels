@@ -164,7 +164,7 @@ public final class PlayerActivity extends Activity {
             if(player==null) createPlayer();
             Catalog.Stream stream=channel.streams.get(line);
             DefaultHttpDataSource.Factory http=new DefaultHttpDataSource.Factory().setConnectTimeoutMs(10000).setReadTimeoutMs(12000)
-                    .setAllowCrossProtocolRedirects(true).setUserAgent("Mozilla/5.0 (compatible; PublicTV/1.0)")
+                    .setAllowCrossProtocolRedirects(true).setUserAgent("Mozilla/5.0 (compatible; PublicTV/1.1)")
                     .setDefaultRequestProperties(stream.headers);
             HlsMediaSource source=new HlsMediaSource.Factory(http).createMediaSource(new MediaItem.Builder()
                     .setUri(stream.url).setLiveConfiguration(new MediaItem.LiveConfiguration.Builder().setTargetOffsetMs(10000).build()).build());

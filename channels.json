@@ -1,9 +1,425 @@
 {
   "schema_version": 1,
   "min_app_version": 1,
-  "revision": 2,
-  "updated_at": "2026-11-27T16:24:26.994648+00:00",
+  "revision": 3,
+  "updated_at": "2026-11-28T00:33:28.151937+00:00",
   "channels": [
+    {
+      "id": "cctv1",
+      "number": 37,
+      "name": "CCTV-1 综合",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv1/",
+      "aliases": "中央一台 央视1套 CCTV1 综合",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/501/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv2",
+      "number": 38,
+      "name": "CCTV-2 财经",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv2/",
+      "aliases": "中央二台 央视2套 CCTV2 财经",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/502/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://61.136.172.236:9901/tsfile/live/0002_1.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv3",
+      "number": 39,
+      "name": "CCTV-3 综艺",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv3/",
+      "aliases": "中央三台 央视3套 CCTV3 综艺",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · AAC",
+          "url": "http://112.46.105.20:8009/hls/3/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 3 · 1080p · 需MP2音频支持",
+          "url": "http://gmxw.7766.org:808/hls/91/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv4",
+      "number": 40,
+      "name": "CCTV-4 中文国际亚洲",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv4/",
+      "aliases": "中央四台 央视4套 CCTV4 中文国际亚洲",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/4/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.85.60:8009/hls/4/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv5",
+      "number": 41,
+      "name": "CCTV-5 体育",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv5/",
+      "aliases": "中央五台 央视5套 CCTV5 体育",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · AAC",
+          "url": "http://112.46.105.20:8009/hls/503/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://183.11.239.36:808/hls/93/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv6",
+      "number": 42,
+      "name": "CCTV-6 电影",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv6/",
+      "aliases": "中央六台 央视6套 CCTV6 电影",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · AAC",
+          "url": "http://112.46.105.20:8009/hls/6/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv7",
+      "number": 43,
+      "name": "CCTV-7 国防军事",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv7/",
+      "aliases": "中央七台 央视7套 CCTV7 国防军事",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/504/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 576p · 需MP2音频支持",
+          "url": "http://183.11.239.36:808/hls/25/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 3 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.85.60:8009/hls/504/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv8",
+      "number": 44,
+      "name": "CCTV-8 电视剧",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv8/",
+      "aliases": "中央八台 央视8套 CCTV8 电视剧",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · AAC",
+          "url": "http://112.46.105.20:8009/hls/8/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 3 · 1080p · 需MP2音频支持",
+          "url": "http://gmxw.7766.org:808/hls/96/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 4 · 1080p · 需MP2音频支持",
+          "url": "http://183.11.239.36:808/hls/96/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv9",
+      "number": 45,
+      "name": "CCTV-9 纪录",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctvjilu/",
+      "aliases": "中央九台 央视9套 CCTV9 纪录",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 576p · AAC",
+          "url": "https://xykt-fix.github.io/Y77.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/509/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 3 · 576p · 需MP2音频支持",
+          "url": "http://183.11.239.36:808/hls/27/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv10",
+      "number": 46,
+      "name": "CCTV-10 科教",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv10/",
+      "aliases": "中央十台 央视10套 CCTV10 科教",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/506/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv11",
+      "number": 47,
+      "name": "CCTV-11 戏曲",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv11/",
+      "aliases": "中央十一台 央视11套 CCTV11 戏曲",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 576p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/11/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://61.136.172.236:9901/tsfile/live/0011_1.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv12",
+      "number": 48,
+      "name": "CCTV-12 社会与法",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv12/",
+      "aliases": "中央十二台 央视12套 CCTV12 社会与法",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/507/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv13",
+      "number": 49,
+      "name": "CCTV-13 新闻",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv13/",
+      "aliases": "中央十三台 央视13套 CCTV13 新闻",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 576p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/13/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv14",
+      "number": 50,
+      "name": "CCTV-14 少儿",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctvchild/",
+      "aliases": "中央十四台 央视14套 CCTV14 少儿",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 576p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/14/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv15",
+      "number": 51,
+      "name": "CCTV-15 音乐",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv15/",
+      "aliases": "中央十五台 央视15套 CCTV15 音乐",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 576p · 需MP2音频支持",
+          "url": "http://112.46.105.20:8009/hls/15/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://gmxw.7766.org:808/hls/102/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
+    {
+      "id": "cctv16",
+      "number": 52,
+      "name": "CCTV-16 奥林匹克",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv16/",
+      "aliases": "中央十六台 央视16套 CCTV16 奥林匹克",
+      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "streams": [
+        {
+          "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
+          "url": "http://gmxw.7766.org:808/hls/169/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        },
+        {
+          "name": "GitHub 线路 2 · 1080p · 需MP2音频支持",
+          "url": "http://183.11.239.36:808/hls/169/index.m3u8",
+          "codec": "h264/mp2",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
+        }
+      ]
+    },
     {
       "id": "cctv4-europe",
       "number": 1,
@@ -18,9 +434,10 @@
           "name": "欧洲公开线路",
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:54:17.954602+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
-      ]
+      ],
+      "aliases": "中央四台 欧洲 CCTV4欧洲"
     },
     {
       "id": "cgtn",
@@ -36,7 +453,7 @@
           "name": "公开线路 1",
           "url": "https://english-livebkali.cgtn.com/live/encgtn.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -54,7 +471,7 @@
           "name": "公开线路 1",
           "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -72,7 +489,7 @@
           "name": "公开线路 1",
           "url": "https://francais-liveali.cgtn.com/hls/LSvev95OuFZtKLc6CeKEFYXj220802LSTeV6PO0Ut9r71Uq3k5goCA220802cd/playlist.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -90,7 +507,7 @@
           "name": "公开线路 1",
           "url": "https://russian-liveali.cgtn.com/hls/LSvexABhNipibK5KRuUkvHZ7220802LSTeze9o8tdFXMHsb1VosgoT220802cd/playlist.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -108,7 +525,7 @@
           "name": "公开线路 1",
           "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -126,7 +543,7 @@
           "name": "公开线路 1",
           "url": "https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -144,7 +561,7 @@
           "name": "公开线路 1",
           "url": "https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -162,7 +579,121 @@
           "name": "公开线路 1",
           "url": "https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
+        }
+      ]
+    },
+    {
+      "id": "dragon-4k",
+      "number": 53,
+      "name": "东方卫视4K频道",
+      "group": "卫视",
+      "region": "上海",
+      "source": "https://www.bestv.com.cn/",
+      "aliases": "东方卫视 东方4K",
+      "note": "画面台标为东方4K，当前线路实际为1080p H.264/AAC，并非4K分辨率。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC · 1080p",
+          "url": "http://bp-resource-dfl.bestv.cn/148/3/video.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "guangdong",
+      "number": 54,
+      "name": "广东卫视",
+      "group": "卫视",
+      "region": "广东",
+      "source": "https://www.gdtv.cn/",
+      "aliases": "",
+      "note": "公开清单发现，已核对实际台标、解码画面及直播分片推进；不同地区网络和设备解码能力仍可能影响播放。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "shanxi",
+      "number": 55,
+      "name": "山西卫视",
+      "group": "卫视",
+      "region": "山西",
+      "source": "https://www.sxrtv.com/",
+      "aliases": "",
+      "note": "公开清单发现，已核对实际台标、解码画面及直播分片推进；不同地区网络和设备解码能力仍可能影响播放。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://119.39.9.8:9901/tsfile/live/0118_1.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "tianjin",
+      "number": 56,
+      "name": "天津卫视",
+      "group": "卫视",
+      "region": "天津",
+      "source": "https://www.tjbh.com/",
+      "aliases": "",
+      "note": "公开清单发现，已核对实际台标、解码画面及直播分片推进；不同地区网络和设备解码能力仍可能影响播放。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "zhejiang",
+      "number": 57,
+      "name": "浙江卫视",
+      "group": "卫视",
+      "region": "浙江",
+      "source": "https://www.cztv.com/",
+      "aliases": "",
+      "note": "公开清单发现，已核对实际台标、解码画面及直播分片推进；不同地区网络和设备解码能力仍可能影响播放。",
+      "streams": [
+        {
+          "name": "用户提供 · H.264/AAC",
+          "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "user-submission-2026-11-28"
+        }
+      ]
+    },
+    {
+      "id": "shandong-education",
+      "number": 58,
+      "name": "山东教育卫视",
+      "group": "卫视",
+      "region": "山东",
+      "source": "https://www.sdetv.com.cn/",
+      "aliases": "",
+      "note": "公开清单发现，已核对实际台标、解码画面及直播分片推进；不同地区网络和设备解码能力仍可能影响播放。",
+      "streams": [
+        {
+          "name": "公开线路 · H.264/AAC",
+          "url": "http://livewai.sdetv.com.cn/live/da4ebbb91ee8468db5a9d230a535391f_transios/playlist.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-28T00:33:28.098057+00:00",
+          "discovered_via": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8/blob/master/m3u/国内电视台202509.m3u"
         }
       ]
     },
@@ -180,7 +711,7 @@
           "name": "公开线路 1",
           "url": "http://play1-qk.nmtv.cn/live/1769652018126032.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -198,7 +729,7 @@
           "name": "公开线路 1",
           "url": "http://play1-qk.nmtv.cn/live/1769652109096027.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -216,7 +747,7 @@
           "name": "公开线路 1",
           "url": "http://play1-qk.nmtv.cn/live/1735546697341033.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -234,7 +765,7 @@
           "name": "公开线路 1",
           "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -252,7 +783,7 @@
           "name": "公开线路 1",
           "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -270,7 +801,7 @@
           "name": "公开线路 1",
           "url": "https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -288,7 +819,7 @@
           "name": "公开线路 1",
           "url": "https://liveplus.lzr.com.cn/wlpd/HD/live.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -306,7 +837,7 @@
           "name": "公开线路 1",
           "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -324,139 +855,7 @@
           "name": "公开线路 1",
           "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-qianjiang",
-      "number": 19,
-      "name": "浙江钱江",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-economy",
-      "number": 20,
-      "name": "浙江经济",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel003/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-education",
-      "number": 21,
-      "name": "浙江教科",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-life",
-      "number": 22,
-      "name": "浙江民生",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel006/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-news",
-      "number": 23,
-      "name": "浙江新闻",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-international",
-      "number": 24,
-      "name": "浙江国际",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel010/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        },
-        {
-          "name": "公开线路 2",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel10/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "zj-documentary",
-      "number": 25,
-      "name": "之江纪录",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -474,7 +873,7 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -492,7 +891,7 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu2/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -510,97 +909,7 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "yuyao-news",
-      "number": 29,
-      "name": "余姚新闻综合",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "yuyao-culture",
-      "number": 30,
-      "name": "余姚姚江文化",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "yuyao-life",
-      "number": 31,
-      "name": "余姚生活",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "xinchang-news",
-      "number": 32,
-      "name": "新昌新闻综合",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
-        }
-      ]
-    },
-    {
-      "id": "xinchang-film",
-      "number": 33,
-      "name": "新昌休闲影视",
-      "group": "地方台",
-      "region": "浙江",
-      "source": "https://www.cztv.com/",
-      "discovered_via": "https://github.com/iptv-org/iptv/blob/master/streams/cn.m3u",
-      "note": "公开网页直播线路；节目可能临时限播或停播，具体可用性取决于所在地网络和电视解码能力。",
-      "streams": [
-        {
-          "name": "公开线路 1",
-          "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8",
-          "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -618,7 +927,7 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -636,7 +945,7 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
     },
@@ -654,9 +963,83 @@
           "name": "公开线路 1",
           "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8",
           "codec": "h264/aac",
-          "checked_at": "2026-11-27T15:39:22.235351+00:00"
+          "checked_at": "2026-11-27T23:55:13.713171+00:00"
         }
       ]
+    }
+  ],
+  "web_channels": [
+    {
+      "id": "web-cctv1",
+      "name": "CCTV-1 综合",
+      "url": "https://tv.cctv.com/live/cctv1/",
+      "aliases": "中央一台 央视1套"
+    },
+    {
+      "id": "web-cctv2",
+      "name": "CCTV-2 财经",
+      "url": "https://tv.cctv.com/live/cctv2/",
+      "aliases": "中央二台 央视2套"
+    },
+    {
+      "id": "web-cctv4",
+      "name": "CCTV-4 中文国际亚洲",
+      "url": "https://tv.cctv.com/live/cctv4/",
+      "aliases": "中央四台 央视4套"
+    },
+    {
+      "id": "web-cctv7",
+      "name": "CCTV-7 国防军事",
+      "url": "https://tv.cctv.com/live/cctv7/",
+      "aliases": "中央七台 央视7套"
+    },
+    {
+      "id": "web-cctv10",
+      "name": "CCTV-10 科教",
+      "url": "https://tv.cctv.com/live/cctv10/",
+      "aliases": "中央十台 央视10套"
+    },
+    {
+      "id": "web-cctv11",
+      "name": "CCTV-11 戏曲",
+      "url": "https://tv.cctv.com/live/cctv11/",
+      "aliases": "中央十一台 央视11套"
+    },
+    {
+      "id": "web-cctv13",
+      "name": "CCTV-13 新闻",
+      "url": "https://tv.cctv.com/live/cctv13/",
+      "aliases": "中央十三台 央视13套"
+    },
+    {
+      "id": "web-cctv14",
+      "name": "CCTV-14 少儿",
+      "url": "https://tv.cctv.com/live/cctvchild/",
+      "aliases": "中央十四台 央视14套"
+    },
+    {
+      "id": "web-cctv15",
+      "name": "CCTV-15 音乐",
+      "url": "https://tv.cctv.com/live/cctv15/",
+      "aliases": "中央十五台 央视15套"
+    },
+    {
+      "id": "web-cctv16",
+      "name": "CCTV-16 奥林匹克",
+      "url": "https://tv.cctv.com/live/cctv16/",
+      "aliases": "中央十六台 央视16套"
+    },
+    {
+      "id": "web-cctv17",
+      "name": "CCTV-17 农业农村",
+      "url": "https://tv.cctv.com/live/cctv17/",
+      "aliases": "中央十七台 央视17套"
+    },
+    {
+      "id": "web-cctv5plus",
+      "name": "CCTV-5+ 体育赛事",
+      "url": "https://tv.cctv.com/live/cctv5plus/",
+      "aliases": "CCTV5+ 央视体育赛事"
     }
   ]
 }

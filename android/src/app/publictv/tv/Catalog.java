@@ -10,6 +10,28 @@ public final class Catalog {
     public final long revision;
     public final String updatedAt;
     public final List<Channel> channels;
+    public final List<WebChannel> webChannels;
+    public static final class WebChannel {
+        public final String id, name, url, aliases;
+        WebChannel(JSONObject value) throws Exception {
+            id = text(value, "id", 64);
+            if (!id.matches("web-[a-z0-9-]+")) throw new IllegalArgumentException("官网标识不合法");
+            name = text(value, "name", 80);
+            url = url(value.getString("url"), true);
+            URI uri = new URI(url);
+            if (!"tv.cctv.com".equals(uri.getHost()) || uri.getPort() != -1
+                    || uri.getQuery() != null || !uri.getPath().matches("/live/[a-z0-9]+/"))
+                throw new IllegalArgumentException("需要央视官方直播页面");
+            aliases = optionalAliases(value);
+        }
+    }
+    private static String optionalAliases(JSONObject value) throws Exception {
+        Object raw = value.opt("aliases");
+        if (raw == null) return "";
+        if (!(raw instanceof String) || ((String) raw).length() > 160)
+            throw new IllegalArgumentException("搜索别名必须是文字且不超过160字");
+        return (String) raw;
+    }
     public static final class Stream {
         public final String name, url;
         public final Map<String,String> headers;
@@ -31,7 +53,7 @@ public final class Catalog {
         }
     }
     public static final class Channel {
-        public final String id, name, group, region, source, note;
+        public final String id, name, group, region, source, note, aliases;
         public final int number;
         public final List<Stream> streams;
         Channel(JSONObject value) throws Exception {
@@ -42,6 +64,7 @@ public final class Catalog {
             region = text(value, "region", 48);
             source = url(value.getString("source"), false);
             note = value.optString("note", "");
+            aliases = optionalAliases(value);
             if (note.length() > 400) throw new IllegalArgumentException("频道说明过长");
             long rawNumber = integer(value,"number");
             if (rawNumber < 1 || rawNumber > 9999) throw new IllegalArgumentException("频道编号越界");
@@ -58,9 +81,10 @@ public final class Catalog {
             streams = Collections.unmodifiableList(list);
         }
     }
-    private Catalog(long revision, String updatedAt, List<Channel> channels) {
+    private Catalog(long revision, String updatedAt, List<Channel> channels, List<WebChannel> webChannels) {
         this.revision = revision; this.updatedAt = updatedAt;
         this.channels = Collections.unmodifiableList(channels);
+        this.webChannels = Collections.unmodifiableList(webChannels);
     }
     public static Catalog parse(String json) throws Exception {
         JSONObject root = new JSONObject(json);
@@ -80,7 +104,17 @@ public final class Catalog {
             if (!ids.add(c.id) || !numbers.add(c.number)) throw new IllegalArgumentException("频道标识或编号重复");
             channels.add(c);
         }
-        return new Catalog(revision, date, channels);
+        List<WebChannel> webChannels = new ArrayList<WebChannel>();
+        if (root.has("web_channels")) {
+            JSONArray web = root.getJSONArray("web_channels");
+            if (web.length() > 100) throw new IllegalArgumentException("官网入口过多");
+            for (int i=0; i<web.length(); i++) {
+                WebChannel c = new WebChannel(web.getJSONObject(i));
+                if (!ids.add(c.id)) throw new IllegalArgumentException("频道标识重复");
+                webChannels.add(c);
+            }
+        }
+        return new Catalog(revision, date, channels, webChannels);
     }
     public Channel find(String id) {
         for (Channel c : channels) if (c.id.equals(id)) return c;

@@ -24,6 +24,25 @@ class CatalogTest(unittest.TestCase):
     def test_cookie(self):self.reject(lambda d:d["channels"][0]["streams"][0].update(headers={"Cookie":"secret"}))
     def test_future_app(self):self.reject(lambda d:d.update(min_app_version=999))
     def test_fraction_revision(self):self.reject(lambda d:d.update(revision=1.5))
+    def test_alias_type(self):self.reject(lambda d:d["channels"][0].update(aliases=["CCTV"]))
+    def test_old_catalog_without_optional_fields(self):
+        self.data.pop("web_channels",None)
+        for channel in self.data["channels"]:channel.pop("aliases",None)
+        catalog.validate(self.data)
+    def web(self,url="https://tv.cctv.com/live/cctv1/"):
+        self.data["web_channels"]=[{"id":"web-cctv1","name":"CCTV-1 综合","url":url,"aliases":"中央一台"}]
+    def test_official_entry(self):
+        self.web();catalog.validate(self.data)
+        self.assertNotIn("tv.cctv.com/live/cctv1/",catalog.export(self.data))
+    def test_unofficial_entry(self):
+        for url in ["http://tv.cctv.com/live/cctv1/","https://tv.cctv.com.evil.example/live/cctv1/",
+                    "https://tv.cctv.com/live/cctv1/?redirect=elsewhere",
+                    "https://tv.cctv.com:8443/live/cctv1/","https://tv.cctv.com/other/"]:
+            self.web(url)
+            with self.assertRaises((AssertionError,ValueError)):catalog.validate(self.data)
+    def test_duplicate_official_entry(self):
+        self.web()
+        self.reject(lambda d:d["web_channels"].append(copy.deepcopy(d["web_channels"][0])))
     def test_m3u_matches_json(self):
         self.assertEqual((ROOT/"channels.m3u").read_text(),catalog.export(self.data))
 

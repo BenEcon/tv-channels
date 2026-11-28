@@ -1,18 +1,28 @@
 # 看电视 · Android 4.4
 
-一个适合旧电视和遥控器的原生直播应用，以及可独立维护的公共频道库。当前为 **1.0 测试版**，尚待实体电视验证。
+一个适合旧电视和遥控器的原生直播应用，以及可独立维护的公共频道库。当前为 **1.1 测试版**，尚待实体电视验证。
 
-安装包在本仓库 **Releases** 页面。下载 `Public-TV-Android4.4-v1.0.apk`，通过 U 盘安装，或用 `adb install -r` 覆盖安装。最低系统 Android 4.4 / API19，不要求触摸屏。应用名称为「看电视」，包名 `app.publictv.tv`，可与看剧、投屏应用同时安装。
+![看电视图标与电视桌面横幅](branding/preview.png)
+
+安装包在本仓库 **Releases** 页面。下载 `Public-TV-Android4.4-v1.1.apk`，通过 U 盘安装，或用 `adb install -r` 覆盖安装。最低系统 Android 4.4 / API19，不要求触摸屏。应用名称为「看电视」，包名 `app.publictv.tv`，可与看剧、投屏应用同时安装。
+
+1.1 新增图标、电视桌面横幅和遥控器界面；补充 CCTV-1 等直播频道，支持“中央一台”等中文别名搜索。可覆盖安装 1.0 并保留收藏。图形源码见 [branding](branding/README.md)。
 
 详细步骤见 [安装说明](安装说明.md)，测试范围见 [验证记录](验证记录.md)。
 
-## 首版频道
+![Android 4.4 实际视图布局快照](branding/home-layout-api19.png)
 
-默认库收录 36 个频道、37 条线路：CCTV-4 中文国际欧洲版、CGTN 多语种与央视国际视频通讯社公开频道、内蒙古卫视，以及浙江、广东、湖北、甘肃、内蒙古地方台。完整名单见 [channels.json](channels.json)。
+## 当前频道
 
-首版并非央视及地方台的完整全集。CCTV-1 等常见频道未找到经核对且适合长期直接播放的公开线路，因此暂未收录。一次检查可用不代表永久可用；节目版权、播出时段、地区和网络会影响实际播放。网页能免费看，也不意味着所有节目都提供可供第三方播放器长期使用的地址。
+默认库 revision 3 收录 **46 个直播频道、62 条线路**，包括 CCTV-1 至 CCTV-16、CCTV-4 欧洲版、CGTN 多语种以及部分卫视和地方台。完整名单见 [channels.json](channels.json)。本次新增 22 个频道，并移除原库中 12 个已冻结的频道，保留现存频道的 ID 和编号。
 
-频道目录参考 [iptv-org/iptv](https://github.com/iptv-org/iptv)，逐条探测播放列表、视频分片和编码。保留来源信息，纠正发现的错误台名；不抓取付费账号、不破解 DRM、不加入运营商内网组播或含私人令牌的地址。频道和节目的权利属于各自权利人，本仓库只维护公开链接及播放器代码，不托管节目。
+另外提供 **12 个央视官网入口**：在左侧「央视官网 ↗」打开，明确使用系统浏览器观看；搜索只有官网入口的频道时也会显示入口。CCTV-5+、CCTV-17 暂无通过本次复测的直播放源；部分仅有 MP2 音轨的频道也提供官网备用。网页入口不会混入 M3U 直播列表，Android 4.4 自带的旧浏览器可能无法播放官网。
+
+**音频兼容性：**优先安排 H.264/AAC 线路；部分央视补充线路为 H.264/MP2，需要电视系统解码器支持。CCTV-1 当前是这种线路，桌面抽样有画面，但目标电视的声音尚未验收。每条线路名称和频道来源说明会标明限制。
+
+本次核验了用户提供的 135 个候选地址与 GitHub 新发现的 247 个候选地址，最终新增 38 条线路。检查不仅请求播放列表，还验证视频分片、持续推进、编码和台标；排除录播、冻结分片、测试卡、错标、只有音频和仅 4K HEVC 的候选。过程和筛选结论见 [源核验报告](reports/source-audit-2026-11-28.md)。
+
+GitHub 资源来自 `iptv-org/iptv`、`Free-TV/IPTV`、`imDazui/Tvlist-awesome-m3u-m3u8` 和 `fanmingming/live` 等公开目录。目录的标注不代表正确或始终可用；实际收录地址保存了来源。节目和链接可用性受播出安排、地区、网络及设备解码能力影响。本仓库只维护链接与播放器，不托管节目。
 
 ## 遥控器
 
@@ -49,13 +59,15 @@ https://raw.githubusercontent.com/BenEcon/tv-channels/main/channels.json
 
 ```sh
 python3 scripts/catalog.py bump
-python3 scripts/check_streams.py --output health.json
+python3 scripts/check_streams.py --live --output health.json
 python3 -m unittest discover -s tests -v
 ```
 
 `bump` 增加 revision、填写更新时间并重新生成 M3U。修改通过 GitHub 合并到 `main` 后，电视即可更新，无需重新生成 APK。检查失败应先复测并区分地区限制、停播、失效；不要因一次超时批量删除频道。
 
-CI 在提交和 PR 中检查目录格式和 M3U 一致性。另有每日线路检查及手动运行入口，结果保存在 Actions 的 `stream-health` 工件中，不会自动改写频道库。这个探测验证网络媒体响应，不等于实体电视播放或长期稳定性认证。
+CI 在提交和 PR 中检查目录格式和 M3U 一致性。另有每日线路检查及手动运行入口，结果保存在 Actions 的 `stream-health` 工件中，不会自动改写频道库。`--live` 还会等待至少两个分片周期并检查序号推进，用于发现冻结媒体；它不能自动辨别画面中的错误台标、测试卡或循环节目，这些仍需人工复核。测试不等于实体电视播放或长期稳定性认证。
+
+可选 `aliases` 是搜索别名字符串。可选 `web_channels` 保存央视官网直播页（仅允许 `https://tv.cctv.com/live/.../`），由 1.1 显示为浏览器入口，旧版会忽略此字段。
 
 字段示例：
 
@@ -87,7 +99,7 @@ python3 android/tools/fetch_deps.py
 python3 android/tools/build.py
 ```
 
-生成 `dist/Public-TV-Android4.4-v1.0.apk` 和 SHA-256。可通过 `TV_SDK_ROOT`、`TV_DEPS_ROOT` 指定已有 SDK 与依赖目录。
+生成 `dist/Public-TV-Android4.4-v1.1.apk` 和 SHA-256。可通过 `TV_SDK_ROOT`、`TV_DEPS_ROOT` 指定已有 SDK 与依赖目录。
 
 应用自身代码以 API19 的 `android.jar` 编译，使用 ExoPlayer 2.19.1、Conscrypt 2.5.2 和补充公开根证书；Java lambda 经 R8 降级。单 DEX035、v1/v2 签名，支持 armeabi-v7a / arm64-v8a / x86 / x86_64。播放依赖设备系统解码器，无独立 H.265 软件解码器。
 

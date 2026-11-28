@@ -153,4 +153,59 @@ public final class LiveTvTest extends InstrumentationTestCase {
         getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_DOWN);
         assertTrue((Integer)main(() -> ((android.widget.GridView)field(activity,"grid")).getSelectedItemPosition())>0);
     }
+    public void testOfficialEntryValidationAndOldCatalog()throws Exception{
+        Class<?> type=Class.forName("app.publictv.tv.Catalog");
+        Method parse=type.getMethod("parse",String.class);
+        JSONObject data=new JSONObject(bundled);
+        data.remove("web_channels");
+        Object old=parse.invoke(null,data.toString());
+        assertEquals(0,((java.util.List<?>)field(old,"webChannels")).size());
+        JSONObject entry=new JSONObject().put("id","web-cctv1").put("name","CCTV-1 综合")
+                .put("url","https://tv.cctv.com/live/cctv1/").put("aliases","中央一台");
+        data.put("web_channels",new JSONArray().put(entry));
+        assertEquals(1,((java.util.List<?>)field(parse.invoke(null,data.toString()),"webChannels")).size());
+        for(String url:new String[]{"http://tv.cctv.com/live/cctv1/",
+                "https://tv.cctv.com.evil.example/live/cctv1/",
+                "https://tv.cctv.com/live/cctv1/?redirect=x"}) {
+            entry.put("url",url);
+            try{parse.invoke(null,data.toString());fail("Invalid official URL accepted");}
+            catch(InvocationTargetException expected){}
+        }
+    }
+    public void testSearchAliasesAndReturnToCategory()throws Exception{
+        activity=launch("MainActivity","");
+        main(() -> {
+            Field q=activity.getClass().getDeclaredField("query");q.setAccessible(true);q.set(activity,"中央");
+            Method refresh=activity.getClass().getDeclaredMethod("refresh");refresh.setAccessible(true);refresh.invoke(activity);
+            java.util.List<?> found=(java.util.List<?>)field(activity,"visible");
+            assertTrue("Chinese CCTV aliases should match",found.size()>0);
+            android.widget.GridView grid=(android.widget.GridView)field(activity,"grid");
+            grid.requestFocus();grid.setSelection(0);return null;
+        });
+        getInstrumentation().waitForIdleSync();
+        getInstrumentation().sendKeyDownUpSync(KeyEvent.KEYCODE_DPAD_LEFT);
+        getInstrumentation().waitForIdleSync();
+        assertEquals(Boolean.TRUE,main(() -> ((android.view.View)field(activity,"navigation")).hasFocus()));
+    }
+    public void testHomeLayoutSnapshot()throws Exception{
+        activity=launch("MainActivity","");
+        main(() -> {
+            android.widget.GridView grid=(android.widget.GridView)field(activity,"grid");
+            grid.requestFocus();grid.setSelection(0);return null;
+        });
+        getInstrumentation().waitForIdleSync();
+        main(() -> {
+            android.view.View root=activity.getWindow().getDecorView();
+            assertTrue(root.getWidth()>0 && root.getHeight()>0);
+            android.widget.GridView grid=(android.widget.GridView)field(activity,"grid");
+            assertTrue("Channel cards must fit in the visible grid",grid.getHeight()>=112);
+            android.graphics.Bitmap bitmap=android.graphics.Bitmap.createBitmap(
+                    root.getWidth(),root.getHeight(),android.graphics.Bitmap.Config.ARGB_8888);
+            root.draw(new android.graphics.Canvas(bitmap));
+            try(FileOutputStream out=new FileOutputStream(new File(context.getFilesDir(),"home-layout.png"))) {
+                assertTrue(bitmap.compress(android.graphics.Bitmap.CompressFormat.PNG,100,out));
+            }
+            bitmap.recycle();return null;
+        });
+    }
 }

@@ -1,0 +1,8 @@
+
+app.publictv.tv.tests.LiveTvTest:....
+Test results for InstrumentationTestRunner=....
+Time: 90.898
+
+OK (4 tests)
+
+

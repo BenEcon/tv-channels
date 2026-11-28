@@ -5,10 +5,12 @@ import concurrent.futures
 import datetime
 import json
 import pathlib
+import re
+import time
 import urllib.parse
 import urllib.request
 
-AGENT = "Mozilla/5.0 (compatible; PublicTV/1.0)"
+AGENT = "Mozilla/5.0 (compatible; PublicTV/1.1)"
 
 
 def fetch(url, headers=None, limit=262144):
@@ -17,7 +19,19 @@ def fetch(url, headers=None, limit=262144):
         return response.read(limit), response.url
 
 
-def probe(stream):
+def live_state(text):
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    sequence = re.search(r"(?m)^#EXT-X-MEDIA-SEQUENCE:(\d+)\s*$", text)
+    target = re.search(r"(?m)^#EXT-X-TARGETDURATION:(\d+)\s*$", text)
+    return {
+        "sequence": int(sequence.group(1)) if sequence else None,
+        "target": int(target.group(1)) if target else 6,
+        "ended": "#EXT-X-ENDLIST" in lines,
+        "fragments": [line for line in lines if not line.startswith("#")],
+    }
+
+
+def probe(stream, verify_live=False):
     try:
         url = stream["url"]
         headers = stream.get("headers", {})
@@ -45,7 +59,26 @@ def probe(stream):
             aac = len(fragment) > 2 and fragment[0] == 255 and fragment[1] & 0xF6 == 0xF0
             if not (ts or bmff or aac):
                 raise ValueError("Fragment is not recognizable media")
-            return {"ok": True, "bytes": len(fragment), "playlist": base}
+            result = {"ok": True, "bytes": len(fragment)}
+            if verify_live:
+                before = live_state(text)
+                if before["ended"]:
+                    raise ValueError("Playlist is ended media, not a live stream")
+                # Two segment intervals, bounded to keep large audits finite.
+                delay = min(30, max(6, before["target"] * 2 + 1))
+                time.sleep(delay)
+                latest, _ = fetch(base, headers)
+                latest = latest.decode("utf-8-sig")
+                if not latest.lstrip().startswith("#EXTM3U"):
+                    raise ValueError("Live recheck did not return HLS")
+                after = live_state(latest)
+                advanced = (after["sequence"] is not None and after["sequence"] > before["sequence"]
+                            if before["sequence"] is not None
+                            else bool(set(after["fragments"]) - set(before["fragments"])))
+                if after["ended"] or not advanced:
+                    raise ValueError(f"No advancing live playlist observed within {delay}s")
+                result.update(live_advanced=True, observation_seconds=delay)
+            return result
         raise ValueError("Playlist recursion limit")
     except Exception as error:
         return {"ok": False, "error": str(error)[:180]}
@@ -55,12 +88,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("catalog", nargs="?", default="channels.json")
     parser.add_argument("--output", default="health.json")
+    parser.add_argument("--live", action="store_true", help="Also require an advancing, non-ended media playlist")
     args = parser.parse_args()
     catalog = json.loads(pathlib.Path(args.catalog).read_text())
     jobs = [(channel, stream) for channel in catalog["channels"] for stream in channel["streams"]]
     results = []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as executor:
-        futures = {executor.submit(probe, stream): (channel, stream) for channel, stream in jobs}
+        futures = {executor.submit(probe, stream, args.live): (channel, stream) for channel, stream in jobs}
         for future in concurrent.futures.as_completed(futures):
             channel, stream = futures[future]
             results.append({"channel": channel["id"], "name": channel["name"],

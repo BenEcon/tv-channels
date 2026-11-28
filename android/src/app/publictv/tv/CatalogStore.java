@@ -72,7 +72,7 @@ public final class CatalogStore {
             HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
             connection.setInstanceFollowRedirects(false);
             connection.setConnectTimeout(8000); connection.setReadTimeout(12000);
-            connection.setRequestProperty("User-Agent", "PublicTV/1.0 Android4.4");
+            connection.setRequestProperty("User-Agent", "PublicTV/1.1 Android4.4");
             try {
                 int status = connection.getResponseCode();
                 if (status >= 300 && status < 400) {

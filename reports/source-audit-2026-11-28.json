@@ -1,0 +1,3029 @@
+{
+  "checked_at": "2026-11-28T00:34:28.499822+00:00",
+  "scope": "公开网络抽样；非实体电视或音频验收",
+  "user_candidates": 135,
+  "github_candidates": 247,
+  "user_results": [
+    {
+      "candidate": 1,
+      "label": "CCTV1",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 2,
+      "label": "CCTV2",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 3,
+      "label": "CCTV2",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 4,
+      "label": "CCTV2",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 5,
+      "label": "CCTV3",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 6,
+      "label": "CCTV3",
+      "host": "39.152.103.17:8089",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 7,
+      "label": "CCTV3",
+      "host": "222.169.85.8:9901",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 8,
+      "label": "CCTV3",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 9,
+      "label": "CCTV4",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 10,
+      "label": "CCTV4",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 11,
+      "label": "CCTV4",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 12,
+      "label": "CCTV5",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 13,
+      "label": "CCTV5",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 14,
+      "label": "CCTV5+",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 15,
+      "label": "CCTV5+",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 16,
+      "label": "CCTV5+",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 17,
+      "label": "CCTV5+",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 18,
+      "label": "CCTV6",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 19,
+      "label": "CCTV6",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 20,
+      "label": "CCTV6",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 21,
+      "label": "CCTV6",
+      "host": "xxwx.yoesun.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 22,
+      "label": "CCTV7",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 23,
+      "label": "CCTV7",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 24,
+      "label": "CCTV8",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 25,
+      "label": "CCTV8",
+      "host": "124.165.251.82:85",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 26,
+      "label": "CCTV8",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 27,
+      "label": "CCTV9",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 28,
+      "label": "CCTV10",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 29,
+      "label": "CCTV11",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 30,
+      "label": "CCTV12",
+      "host": "124.165.251.82:85",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 31,
+      "label": "CCTV12",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 32,
+      "label": "CCTV12",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 33,
+      "label": "CCTV13",
+      "host": "event.pull.hebtv.com",
+      "accepted": false,
+      "reason": "测试卡"
+    },
+    {
+      "candidate": 34,
+      "label": "CCTV13",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "分片冻结在2023年"
+    },
+    {
+      "candidate": 35,
+      "label": "CCTV13",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 36,
+      "label": "CCTV13",
+      "host": "t.freetv.fun",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 37,
+      "label": "CCTV14",
+      "host": "event.pull.hebtv.com",
+      "accepted": false,
+      "reason": "测试卡"
+    },
+    {
+      "candidate": 38,
+      "label": "CCTV14",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 39,
+      "label": "CCTV14",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 40,
+      "label": "CCTV14",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 41,
+      "label": "CCTV15",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 42,
+      "label": "CCTV15",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 43,
+      "label": "CCTV15",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 44,
+      "label": "CCTV16",
+      "host": "39.152.103.17:8089",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 45,
+      "label": "CCTV17",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 46,
+      "label": "CCTV17",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 47,
+      "label": "CCTV女性时尚",
+      "host": "39.152.103.17:8089",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 48,
+      "label": "CCTV20241",
+      "host": "p2.bdstatic.com",
+      "accepted": false,
+      "reason": "2024春晚录像"
+    },
+    {
+      "candidate": 49,
+      "label": "安多卫视",
+      "host": "liveout.xntv.tv",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 50,
+      "label": "安多卫视",
+      "host": "liveout.xntv.tv",
+      "accepted": false,
+      "reason": "实际台标尚未确认，不能按安多卫视收录"
+    },
+    {
+      "candidate": 51,
+      "label": "安多卫视",
+      "host": "liveout.xntv.tv",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 52,
+      "label": "北京卫视",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 53,
+      "label": "北京卫视4K超高清",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 54,
+      "label": "重庆卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 55,
+      "label": "大湾区卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 56,
+      "label": "大湾区卫视",
+      "host": "222.128.55.152:9080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 57,
+      "label": "东方卫视",
+      "host": "bp-resource-dfl.bestv.cn",
+      "accepted": false,
+      "reason": "轮播素材，直播列表未推进"
+    },
+    {
+      "candidate": 58,
+      "label": "东方卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 59,
+      "label": "东方卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 60,
+      "label": "东方卫视",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 61,
+      "label": "东方卫视4K",
+      "host": "bp-resource-dfl.bestv.cn",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 62,
+      "label": "东方卫视4K",
+      "host": "bp-resource-dfl.bestv.cn",
+      "accepted": false,
+      "reason": "同源HTTPS变体，避免重复"
+    },
+    {
+      "candidate": 63,
+      "label": "东南卫视",
+      "host": "live.zohi.tv",
+      "accepted": false,
+      "reason": "停播提示画面"
+    },
+    {
+      "candidate": 64,
+      "label": "东南卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 65,
+      "label": "东森亚洲卫视",
+      "host": "p2hs.vzan.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 66,
+      "label": "东森亚洲卫视",
+      "host": "pull-hsbj.vzan.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 67,
+      "label": "甘肃卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 68,
+      "label": "广东卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 69,
+      "label": "广东卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 70,
+      "label": "广东卫视",
+      "host": "222.169.85.8:9901",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 71,
+      "label": "广东卫视",
+      "host": "hlsztemgsplive.miguvideo.com:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 72,
+      "label": "广西卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 73,
+      "label": "贵州卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 74,
+      "label": "海南卫视",
+      "host": "nn.7x9d.cn",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 75,
+      "label": "海南卫视",
+      "host": "nn.7x9d.cn",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 76,
+      "label": "海南卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 77,
+      "label": "海南卫视",
+      "host": "111.221.137.234:44330",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 78,
+      "label": "海南卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 79,
+      "label": "海南卫视",
+      "host": "39.152.103.17:8089",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 80,
+      "label": "海峡卫视",
+      "host": "hlsbkmgsplive.miguvideo.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 81,
+      "label": "海峡卫视",
+      "host": "8.138.7.223",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 82,
+      "label": "河北卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 83,
+      "label": "河南卫视",
+      "host": "tvpull.dxhmt.cn:9081",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 84,
+      "label": "河南卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 85,
+      "label": "河南卫视",
+      "host": "1.94.31.214",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 86,
+      "label": "河南卫视",
+      "host": "t.freetv.fun",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 87,
+      "label": "河南卫视",
+      "host": "tvcdn.stream3.hndt.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 88,
+      "label": "黑龙江卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "台标未确认且后续复测失败"
+    },
+    {
+      "candidate": 89,
+      "label": "黑龙江卫视",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 90,
+      "label": "湖北卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 91,
+      "label": "湖南卫视",
+      "host": "61.163.181.78:85",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 92,
+      "label": "湖南卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 93,
+      "label": "湖南卫视",
+      "host": "hlsal-ldvt.qing.mgtv.com",
+      "accepted": false,
+      "reason": "4K HEVC，不适合默认Android4.4解码"
+    },
+    {
+      "candidate": 94,
+      "label": "湖南卫视",
+      "host": "hlsal-ldvt.qing.mgtv.com",
+      "accepted": false,
+      "reason": "4K HEVC，不适合默认Android4.4解码"
+    },
+    {
+      "candidate": 95,
+      "label": "湖南卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 96,
+      "label": "湖南卫视",
+      "host": "t.freetv.fun",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 97,
+      "label": "吉林卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 98,
+      "label": "江苏卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 99,
+      "label": "江西卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 100,
+      "label": "江西卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 101,
+      "label": "辽宁卫视",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 102,
+      "label": "辽宁卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 103,
+      "label": "内蒙古卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 104,
+      "label": "内蒙古卫视",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "错标为内蒙古，实际浙江新闻且分片冻结"
+    },
+    {
+      "candidate": 105,
+      "label": "宁夏卫视",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 106,
+      "label": "宁夏卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 107,
+      "label": "青海卫视",
+      "host": "43.251.226.89:8080",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 108,
+      "label": "青海卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 109,
+      "label": "青海卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 110,
+      "label": "山东卫视",
+      "host": "120.76.248.139",
+      "accepted": false,
+      "reason": "初检可解码，后续两次复测失败"
+    },
+    {
+      "candidate": 111,
+      "label": "山东卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 112,
+      "label": "山西卫视",
+      "host": "m3u8.channel.wsrtv.com.cn",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 113,
+      "label": "山西卫视",
+      "host": "119.39.9.8:9901",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 114,
+      "label": "山西卫视",
+      "host": "t.freetv.fun",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 115,
+      "label": "陕西卫视",
+      "host": "hlsbkmgsplive.miguvideo.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 116,
+      "label": "深圳卫视",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 117,
+      "label": "深圳卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 118,
+      "label": "四川卫视4K",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 119,
+      "label": "四川卫视4K",
+      "host": "39.152.103.17:8089",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 120,
+      "label": "天津卫视",
+      "host": "112.27.235.94:8000",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 121,
+      "label": "天津卫视",
+      "host": "222.169.85.8:9901",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 122,
+      "label": "西藏卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 123,
+      "label": "新疆卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 124,
+      "label": "新疆卫视",
+      "host": "218.84.12.186:8001",
+      "accepted": false,
+      "reason": "新疆卫视测试卡"
+    },
+    {
+      "candidate": 125,
+      "label": "新疆卫视",
+      "host": "218.84.12.186:8001",
+      "accepted": false,
+      "reason": "新疆卫视测试卡"
+    },
+    {
+      "candidate": 126,
+      "label": "延边卫视",
+      "host": "l.cztvcloud.com",
+      "accepted": false,
+      "reason": "错标为延边，实际新昌生活且分片冻结"
+    },
+    {
+      "candidate": 127,
+      "label": "云南卫视",
+      "host": "tvbox6.icu",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 128,
+      "label": "浙江卫视",
+      "host": "ali-xwl.cztv.com",
+      "accepted": true,
+      "reason": "媒体分片、连续性、台标及H.264/AAC画面通过"
+    },
+    {
+      "candidate": 129,
+      "label": "浙江卫视",
+      "host": "play-qukan.cztv.com",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 130,
+      "label": "浙江卫视",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "分片冻结在2025年"
+    },
+    {
+      "candidate": 131,
+      "label": "浙江卫视",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "分片冻结在2025年"
+    },
+    {
+      "candidate": 132,
+      "label": "浙江卫视",
+      "host": "183.215.134.239:19901",
+      "accepted": false,
+      "reason": "本次探测未取得可用媒体；不代表所有地区永久失效"
+    },
+    {
+      "candidate": 133,
+      "label": "浙江卫视",
+      "host": "ali-m-l.cztv.com:80",
+      "accepted": false,
+      "reason": "分片冻结在2025年"
+    },
+    {
+      "candidate": 134,
+      "label": "浙江卫视",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "分片冻结在2025年"
+    },
+    {
+      "candidate": 135,
+      "label": "浙江卫视",
+      "host": "ali-m-l.cztv.com",
+      "accepted": false,
+      "reason": "分片冻结在2023年"
+    }
+  ],
+  "github_results": [
+    {
+      "candidate": "g1",
+      "label": "BRTV 北京卫视 (1080p)",
+      "host": "go.bkpcp.top",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g2",
+      "label": "BRTV 北京卫视 [Not 24/7]",
+      "host": "ivi.bupt.edu.cn",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g3",
+      "label": "CCTV-1 (1080p)",
+      "host": "69.30.245.50",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g4",
+      "label": "CCTV-1 (1080p)",
+      "host": "198.204.240.250:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g5",
+      "label": "CCTV-1 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "抽样间出现购物广告替播；虽后来出现CCTV1台标，未纳入可靠线路"
+    },
+    {
+      "candidate": "g6",
+      "label": "CCTV-1",
+      "host": "liveplay-srs.voc.com.cn",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "错标CCTV1，画面是花垣综合"
+    },
+    {
+      "candidate": "g7",
+      "label": "CCTV-2 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g8",
+      "label": "CCTV-3 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g9",
+      "label": "CCTV-4 Asia (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g10",
+      "label": "CCTV-5+ (1080p)",
+      "host": "php.jdshipin.com",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "网络探测通过但后续解码未通过"
+    },
+    {
+      "candidate": "g11",
+      "label": "CCTV-5+",
+      "host": "myip.pdtvhd.com",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g12",
+      "label": "CCTV-6 (1080p)",
+      "host": "69.30.245.50",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g13",
+      "label": "CCTV-6 (1080p)",
+      "host": "198.204.240.250:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g14",
+      "label": "CCTV-6 [Geo-blocked]",
+      "host": "live.eac-news.com",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g15",
+      "label": "CCTV-7 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g16",
+      "label": "CCTV-8 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g17",
+      "label": "CCTV-9 (576i)",
+      "host": "xykt-fix.github.io",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g18",
+      "label": "CCTV-10 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g19",
+      "label": "CCTV-10 (576i)",
+      "host": "cdn4.skygo.mn",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "网络探测通过但后续解码未通过"
+    },
+    {
+      "candidate": "g20",
+      "label": "CCTV-11 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g21",
+      "label": "CCTV-12 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g22",
+      "label": "CCTV-13 (1080p)",
+      "host": "go.bkpcp.top",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g23",
+      "label": "CCTV-13 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g24",
+      "label": "CCTV-14 (1080p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g25",
+      "label": "CCTV-15 (720p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g26",
+      "label": "CCTV-16 (1080p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g27",
+      "label": "CCTV-17 (1080p)",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g28",
+      "label": "云南卫视 (1080p)",
+      "host": "hwapi.yunshicloud.com",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g29",
+      "label": "云南卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g30",
+      "label": "云南卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g31",
+      "label": "云南卫视 (576p)",
+      "host": "223.110.245.157",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g32",
+      "label": "云南卫视 (576p)",
+      "host": "223.110.245.159",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g33",
+      "label": "云南卫视 (576p)",
+      "host": "223.110.245.173",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g34",
+      "label": "云南卫视 (576p) [Not 24/7]",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g35",
+      "label": "兵团卫视 (540p) [Not 24/7]",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g36",
+      "label": "内蒙古卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g37",
+      "label": "内蒙古卫视 (576p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g38",
+      "label": "内蒙古卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g39",
+      "label": "内蒙古卫视 (576p)",
+      "host": "223.110.245.173",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g40",
+      "label": "厦门卫视 (576p)",
+      "host": "223.110.245.159",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g41",
+      "label": "厦门卫视 (540p) [Not 24/7]",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g42",
+      "label": "四川卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g43",
+      "label": "四川卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g44",
+      "label": "四川卫视 (576p)",
+      "host": "223.110.245.145",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g45",
+      "label": "四川卫视 (540p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g46",
+      "label": "四川卫视 (360p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g47",
+      "label": "天津卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g48",
+      "label": "天津卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g49",
+      "label": "天津卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g50",
+      "label": "天津卫视 (1080p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g51",
+      "label": "天津卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g52",
+      "label": "天津卫视 (1080p)",
+      "host": "223.110.243.170",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g53",
+      "label": "天津卫视 (1080p)",
+      "host": "223.110.245.155",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g54",
+      "label": "天津卫视 (1080p)",
+      "host": "223.110.245.165",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g55",
+      "label": "天津卫视 (1080p)",
+      "host": "223.110.245.170",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g56",
+      "label": "天津卫视 (576p)",
+      "host": "183.207.249.12",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g57",
+      "label": "天津卫视 (576p)",
+      "host": "223.110.245.151",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g58",
+      "label": "宁夏卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g59",
+      "label": "宁夏卫视 (576p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g60",
+      "label": "宁夏卫视 (576p)",
+      "host": "183.207.248.11",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g61",
+      "label": "宁夏卫视 (576p)",
+      "host": "223.110.245.151",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g62",
+      "label": "宁夏卫视 (540p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g63",
+      "label": "宁夏卫视 (576p) [Not 24/7]",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g64",
+      "label": "山东卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g65",
+      "label": "山东卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g66",
+      "label": "山东卫视 (1080p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g67",
+      "label": "山东卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g68",
+      "label": "山东卫视 (1080p)",
+      "host": "223.110.243.171",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g69",
+      "label": "山东卫视 (1080p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g70",
+      "label": "山东卫视 (1080p)",
+      "host": "223.110.254.207:6610",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g71",
+      "label": "山东卫视 (720p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g72",
+      "label": "山东卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g73",
+      "label": "山东卫视 (576p)",
+      "host": "223.110.245.149",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g74",
+      "label": "康巴卫视 (576p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g75",
+      "label": "康巴卫视 (720p) [Not 24/7]",
+      "host": "scgctvshow.sctv.com",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g76",
+      "label": "延边卫视 (576p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g77",
+      "label": "延边卫视 (576p)",
+      "host": "223.110.245.161",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g78",
+      "label": "新疆卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g79",
+      "label": "新疆卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g80",
+      "label": "新疆卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g81",
+      "label": "新疆卫视 (576p)",
+      "host": "183.207.249.15",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g82",
+      "label": "新疆卫视 (576p)",
+      "host": "223.110.243.136",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g83",
+      "label": "新疆卫视 (540p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g84",
+      "label": "江苏卫视 (1080p)",
+      "host": "39.134.24.166",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g85",
+      "label": "江苏卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g86",
+      "label": "江苏卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g87",
+      "label": "江苏卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g88",
+      "label": "江苏卫视 (1080p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g89",
+      "label": "江苏卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g90",
+      "label": "江苏卫视 (1080p)",
+      "host": "183.207.249.34",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g91",
+      "label": "江苏卫视 (1080p)",
+      "host": "223.110.245.157",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g92",
+      "label": "江苏卫视 (1080p)",
+      "host": "223.110.245.170",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g93",
+      "label": "江苏卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g94",
+      "label": "江苏卫视 (1080p) [Not 24/7]",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g95",
+      "label": "江西卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g96",
+      "label": "江西卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g97",
+      "label": "江西卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g98",
+      "label": "江西卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g99",
+      "label": "江西卫视 (1080p)",
+      "host": "183.207.249.11",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g100",
+      "label": "江西卫视 (1080p)",
+      "host": "223.110.245.170",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g101",
+      "label": "江西卫视 (1080p)",
+      "host": "223.110.254.199:6610",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g102",
+      "label": "江西卫视 (720p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g103",
+      "label": "江西卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g104",
+      "label": "江西卫视 (576p)",
+      "host": "183.207.249.15",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g105",
+      "label": "江西卫视 (360p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g106",
+      "label": "浙江卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g107",
+      "label": "浙江卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g108",
+      "label": "浙江卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g109",
+      "label": "浙江卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g110",
+      "label": "浙江卫视 (1080p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g111",
+      "label": "浙江卫视 (1080p)",
+      "host": "183.207.249.34",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g112",
+      "label": "浙江卫视 (1080p)",
+      "host": "223.110.243.173",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g113",
+      "label": "浙江卫视 (1080p)",
+      "host": "223.110.245.143",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g114",
+      "label": "浙江卫视 (1080p)",
+      "host": "223.110.245.159",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g115",
+      "label": "浙江卫视 (1080p)",
+      "host": "223.110.254.210:6610",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g116",
+      "label": "浙江卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g117",
+      "label": "深圳卫视 (1080p)",
+      "host": "39.134.24.166",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g118",
+      "label": "深圳卫视 (1080p)",
+      "host": "39.134.39.39",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g119",
+      "label": "深圳卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g120",
+      "label": "深圳卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g121",
+      "label": "深圳卫视 (1080p)",
+      "host": "39.135.138.59:18890",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g122",
+      "label": "深圳卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g123",
+      "label": "深圳卫视 (1080p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g124",
+      "label": "深圳卫视 (1080p)",
+      "host": "183.207.249.37",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g125",
+      "label": "深圳卫视 (1080p)",
+      "host": "223.110.243.171",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g126",
+      "label": "深圳卫视 (1080p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g127",
+      "label": "深圳卫视 (1080p) [Not 24/7]",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g128",
+      "label": "西藏卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g129",
+      "label": "西藏卫视 (576p)",
+      "host": "117.169.120.140:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g130",
+      "label": "西藏卫视 (576p)",
+      "host": "183.207.249.16",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g131",
+      "label": "贵州卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g132",
+      "label": "贵州卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g133",
+      "label": "贵州卫视 (576p)",
+      "host": "223.110.245.149",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g134",
+      "label": "贵州卫视 (360p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g135",
+      "label": "辽宁卫视 (1080p)",
+      "host": "39.134.39.37",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g136",
+      "label": "辽宁卫视 (1080p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g137",
+      "label": "辽宁卫视 (1080p)",
+      "host": "39.135.138.59:18890",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g138",
+      "label": "辽宁卫视 (1080p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g139",
+      "label": "辽宁卫视 (1080p)",
+      "host": "223.110.245.145",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g140",
+      "label": "辽宁卫视 (720p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g141",
+      "label": "辽宁卫视 (576p)",
+      "host": "183.207.248.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g142",
+      "label": "辽宁卫视 (576p)",
+      "host": "183.207.249.12",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g143",
+      "label": "辽宁卫视 (576p)",
+      "host": "183.207.249.71",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g144",
+      "label": "陕西卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g145",
+      "label": "陕西卫视 (576p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g146",
+      "label": "陕西卫视 (540p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g147",
+      "label": "青海卫视 (576p)",
+      "host": "39.134.115.163:8080",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g148",
+      "label": "青海卫视 (540p)",
+      "host": "112.25.48.68",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g149",
+      "label": "黑龙卫视 (1080p)",
+      "host": "223.110.243.169",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g150",
+      "label": "黑龙卫视 (1080p)",
+      "host": "223.110.245.139",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g151",
+      "label": "黑龙卫视 (1080p)",
+      "host": "223.110.245.170",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g152",
+      "label": "黑龙卫视 (720p)",
+      "host": "125.210.152.18:9090",
+      "repository": "https://github.com/iptv-org/iptv",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g153",
+      "label": "CCTV-4 中文国际（欧）",
+      "host": "dash2.antik.sk",
+      "repository": "https://github.com/Free-TV/IPTV",
+      "accepted": false,
+      "reason": "CCTV4欧洲已有已验证线路，本次未增加重复备用"
+    },
+    {
+      "candidate": "g154",
+      "label": "CCTV-4 中文国际（美） Ⓢ",
+      "host": "global.cgtn.cicc.media.caton.cloud",
+      "repository": "https://github.com/Free-TV/IPTV",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g155",
+      "label": "CCTV-9 纪录",
+      "host": "74.91.26.218:82",
+      "repository": "https://github.com/Free-TV/IPTV",
+      "accepted": false,
+      "reason": "同主机多台混入购物替播，未纳入默认库"
+    },
+    {
+      "candidate": "g156",
+      "label": "CCTV1",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g157",
+      "label": "CCTV1",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g158",
+      "label": "CCTV1",
+      "host": "1b6467f415.iok.la:9931",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g159",
+      "label": "CCTV1",
+      "host": "play.kankanlive.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g160",
+      "label": "CCTV1",
+      "host": "112.123.206.32:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g161",
+      "label": "CCTV2",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g162",
+      "label": "CCTV2",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g163",
+      "label": "CCTV2",
+      "host": "58.19.43.46:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g164",
+      "label": "CCTV2",
+      "host": "61.136.172.236:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g165",
+      "label": "CCTV2",
+      "host": "219.135.180.210:18888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g166",
+      "label": "CCTV3",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g167",
+      "label": "CCTV3",
+      "host": "gmxw.7766.org:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g168",
+      "label": "CCTV3",
+      "host": "112.101.78.50:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g169",
+      "label": "CCTV3",
+      "host": "120.76.248.139",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g170",
+      "label": "CCTV3",
+      "host": "58.221.214.82:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g171",
+      "label": "CCTV4",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g172",
+      "label": "CCTV4",
+      "host": "120.76.248.139",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g173",
+      "label": "CCTV4",
+      "host": "112.46.85.60:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g174",
+      "label": "CCTV4",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g175",
+      "label": "CCTV5",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g176",
+      "label": "CCTV5",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g177",
+      "label": "CCTV5",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g178",
+      "label": "CCTV5",
+      "host": "183.11.239.36:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g179",
+      "label": "CCTV5",
+      "host": "120.76.248.139",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g180",
+      "label": "CCTV5+",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g181",
+      "label": "CCTV5+",
+      "host": "111.43.126.240:9003",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g182",
+      "label": "CCTV5+",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g183",
+      "label": "CCTV5+",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g184",
+      "label": "CCTV6",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g185",
+      "label": "CCTV6",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g186",
+      "label": "CCTV6",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g187",
+      "label": "CCTV6",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g188",
+      "label": "CCTV6",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g189",
+      "label": "CCTV7",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g190",
+      "label": "CCTV7",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g191",
+      "label": "CCTV7",
+      "host": "183.11.239.36:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g192",
+      "label": "CCTV7",
+      "host": "112.46.85.60:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g193",
+      "label": "CCTV7",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g194",
+      "label": "CCTV8",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g195",
+      "label": "CCTV8",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g196",
+      "label": "CCTV8",
+      "host": "gmxw.7766.org:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g197",
+      "label": "CCTV8",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g198",
+      "label": "CCTV8",
+      "host": "183.11.239.36:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g199",
+      "label": "CCTV9",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g200",
+      "label": "CCTV9",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g201",
+      "label": "CCTV9",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g202",
+      "label": "CCTV9",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g203",
+      "label": "CCTV9",
+      "host": "183.11.239.36:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g204",
+      "label": "CCTV10",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g205",
+      "label": "CCTV10",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g206",
+      "label": "CCTV10",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g207",
+      "label": "CCTV10",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g208",
+      "label": "CCTV10",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g209",
+      "label": "CCTV11",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g210",
+      "label": "CCTV11",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g211",
+      "label": "CCTV11",
+      "host": "61.136.172.236:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g212",
+      "label": "CCTV11",
+      "host": "125.42.150.89:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g213",
+      "label": "CCTV12",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g214",
+      "label": "CCTV12",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g215",
+      "label": "CCTV12",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g216",
+      "label": "CCTV12",
+      "host": "58.19.43.46:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g217",
+      "label": "CCTV12",
+      "host": "219.135.180.210:18888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g218",
+      "label": "CCTV13",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g219",
+      "label": "CCTV13",
+      "host": "jwplay.hebyun.com.cn",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g220",
+      "label": "CCTV13",
+      "host": "ldncctvwbcdcnc.v.wscdns.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "官方CDRM媒体，普通解码器只出灰屏"
+    },
+    {
+      "candidate": "g221",
+      "label": "CCTV14",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g222",
+      "label": "CCTV14",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g223",
+      "label": "CCTV14",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g224",
+      "label": "CCTV14",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g225",
+      "label": "CCTV15",
+      "host": "58.57.40.22:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g226",
+      "label": "CCTV15",
+      "host": "112.46.105.20:8009",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g227",
+      "label": "CCTV15",
+      "host": "60.29.124.66:6080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g228",
+      "label": "CCTV15",
+      "host": "110.53.52.63:8888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g229",
+      "label": "CCTV15",
+      "host": "gmxw.7766.org:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g230",
+      "label": "CCTV16",
+      "host": "111.43.126.240:9003",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g231",
+      "label": "CCTV16",
+      "host": "58.17.48.228:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g232",
+      "label": "CCTV16",
+      "host": "gmxw.7766.org:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g233",
+      "label": "CCTV16",
+      "host": "183.11.239.36:808",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g234",
+      "label": "CCTV17",
+      "host": "111.43.126.240:9003",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g235",
+      "label": "CCTV17",
+      "host": "120.238.94.10:9901",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g236",
+      "label": "CCTV17",
+      "host": "219.135.180.210:18888",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g237",
+      "label": "CCTV17",
+      "host": "1b6467f415.iok.la:9931",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g238",
+      "label": "CCTV17",
+      "host": "piccpndali.v.myalicdn.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "只有音频，没有视频"
+    },
+    {
+      "candidate": "g239",
+      "label": "CCTV风云足球",
+      "host": "epg.pw",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g240",
+      "label": "tvg-id=\"兵团卫视\" tvg-name=\"兵团卫视\" ,兵团卫视",
+      "host": "liveout.btzx.com.cn",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g241",
+      "label": "康巴卫视",
+      "host": "111.202.12.159:8080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g242",
+      "label": "康巴卫视",
+      "host": "111.202.12.159:8080",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g243",
+      "label": "山东教育卫视",
+      "host": "livewai.sdetv.com.cn",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": true,
+      "reason": "分片持续推进，两次复测及台标画面检查通过；音频能力见频道库"
+    },
+    {
+      "candidate": "g244",
+      "label": "深圳卫视",
+      "host": "115.149.139.141:10001",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g245",
+      "label": "延边卫视",
+      "host": "live.ybtvyun.com",
+      "repository": "https://github.com/imDazui/Tvlist-awesome-m3u-m3u8",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g246",
+      "label": "CCTV-1综合",
+      "host": "[2409:8087:8:21::18]:6610",
+      "repository": "https://github.com/fanmingming/live",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    },
+    {
+      "candidate": "g247",
+      "label": "蒙语卫视",
+      "host": "livestream-bt.nmtv.cn",
+      "repository": "https://github.com/fanmingming/live",
+      "accepted": false,
+      "reason": "本次未通过网络和连续性探测"
+    }
+  ],
+  "removed_frozen_channels": [
+    {
+      "id": "zj-qianjiang",
+      "name": "浙江钱江",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:359977933",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:15:54+0800"
+      ]
+    },
+    {
+      "id": "zj-economy",
+      "name": "浙江经济",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:359977908",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:12:02+0800"
+      ]
+    },
+    {
+      "id": "zj-education",
+      "name": "浙江教科",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:359977931",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:15:24+0800"
+      ]
+    },
+    {
+      "id": "zj-life",
+      "name": "浙江民生",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:359977923",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:14:09+0800"
+      ]
+    },
+    {
+      "id": "zj-news",
+      "name": "浙江新闻",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:360252370",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:14:52+0800"
+      ]
+    },
+    {
+      "id": "zj-international",
+      "name": "浙江国际",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:360257096",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T11:12:41+0800"
+      ]
+    },
+    {
+      "id": "zj-documentary",
+      "name": "之江纪录",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:360252198",
+        "#EXT-X-PROGRAM-DATE-TIME:2025-12-30T10:51:15+0800"
+      ]
+    },
+    {
+      "id": "yuyao-news",
+      "name": "余姚新闻综合",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:298054998",
+        "#EXT-X-PROGRAM-DATE-TIME:2024-03-04T09:46:11+0800"
+      ]
+    },
+    {
+      "id": "yuyao-culture",
+      "name": "余姚姚江文化",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:249679148",
+        "#EXT-X-PROGRAM-DATE-TIME:2022-06-29T14:46:27+0800"
+      ]
+    },
+    {
+      "id": "yuyao-life",
+      "name": "余姚生活",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:298054998",
+        "#EXT-X-PROGRAM-DATE-TIME:2024-03-04T09:46:08+0800"
+      ]
+    },
+    {
+      "id": "xinchang-news",
+      "name": "新昌新闻综合",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:279124990",
+        "#EXT-X-PROGRAM-DATE-TIME:2023-06-05T16:21:44+0800"
+      ]
+    },
+    {
+      "id": "xinchang-film",
+      "name": "新昌休闲影视",
+      "tags": [
+        "#EXT-X-MEDIA-SEQUENCE:164057971",
+        "#EXT-X-PROGRAM-DATE-TIME:2019-10-12T15:25:31+0800"
+      ]
+    }
+  ]
+}
