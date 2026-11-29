@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "min_app_version": 1,
-  "revision": 8,
-  "updated_at": "2026-11-29T13:16:59.737324+00:00",
+  "revision": 9,
+  "updated_at": "2026-11-29T13:42:55.143000+00:00",
   "channels": [
     {
       "id": "cctv1",
@@ -38,8 +38,15 @@
       "region": "全国",
       "source": "https://tv.cctv.com/live/cctv2/",
       "aliases": "中央二台 央视2套 CCTV2 财经",
-      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "note": "2026-11-29 增加720p/1080p H.264/AAC主线，抽样0.4–3.5Mbps；画面和台标、直播推进、180秒连续音画解码及发布前重连通过。开发机实测，目标电视与全天稳定性未验收。 原备用线路仍需MP2系统解码支持。",
       "streams": [
+        {
+          "name": "720p/1080p · AAC 主线",
+          "url": "http://204.12.221.218:8181/3m1080p/cctv2.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-29T13:42:55.143000+00:00",
+          "discovered_via": "https://raw.githubusercontent.com/CCSH/IPTV/main/live_lite.txt"
+        },
         {
           "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
           "url": "http://112.46.105.20:8009/hls/502/index.m3u8",
@@ -175,8 +182,15 @@
       "region": "全国",
       "source": "https://tv.cctv.com/live/cctv7/",
       "aliases": "中央七台 央视7套 CCTV7 国防军事",
-      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "note": "2026-11-29 增加720p H.264/AAC主线，抽样0.8–1.2Mbps；画面和台标、直播推进、180秒连续音画解码及发布前重连通过。开发机实测，目标电视与全天稳定性未验收。 原备用线路仍需MP2系统解码支持。",
       "streams": [
+        {
+          "name": "720p 低码率 · AAC 主线",
+          "url": "http://192.151.150.154/live/cctv7hd.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-29T13:42:55.143000+00:00",
+          "discovered_via": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8"
+        },
         {
           "name": "GitHub 线路 1 · 1080p · 需MP2音频支持",
           "url": "http://112.46.105.20:8009/hls/504/index.m3u8",
@@ -255,8 +269,15 @@
       "region": "全国",
       "source": "https://tv.cctv.com/live/cctvjilu/",
       "aliases": "中央九台 央视9套 CCTV9 纪录",
-      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "note": "2026-11-29 增加720p H.264/AAC主线，抽样0.6–1.9Mbps；画面和台标、直播推进、180秒连续音画解码及发布前重连通过。开发机实测，目标电视与全天稳定性未验收。 原备用线路仍需MP2系统解码支持。",
       "streams": [
+        {
+          "name": "720p 低码率 · AAC 主线",
+          "url": "http://192.151.150.154/live/cctv9hd.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-29T13:42:55.143000+00:00",
+          "discovered_via": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8"
+        },
         {
           "name": "GitHub 线路 1 · 576p · AAC",
           "url": "https://xykt-fix.github.io/Y77.m3u8",
@@ -425,8 +446,15 @@
       "region": "全国",
       "source": "https://tv.cctv.com/live/cctv15/",
       "aliases": "中央十五台 央视15套 CCTV15 音乐",
-      "note": "公开清单发现，已核对台标、解码画面及直播分片推进。含 MP2 音频线路，需电视系统解码器支持；无声或报错时换线，或使用央视官网入口。",
+      "note": "2026-11-29 增加1080p H.264/AAC主线，抽样3.2–3.5Mbps；画面和台标、直播推进、180秒连续音画解码及发布前重连通过。开发机实测，目标电视与全天稳定性未验收。 原备用线路仍需MP2系统解码支持。",
       "streams": [
+        {
+          "name": "1080p · AAC 主线",
+          "url": "http://192.151.150.154/live/cctv15hd.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-29T13:42:55.143000+00:00",
+          "discovered_via": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8"
+        },
         {
           "name": "GitHub 线路 1 · 576p · 需MP2音频支持",
           "url": "http://112.46.105.20:8009/hls/15/index.m3u8",
@@ -1627,6 +1655,25 @@
         }
       ],
       "note": "2026-11-29 新增576p H.264/AAC主线，已核对画面、直播分片推进、完整下载、重连及60秒连续音画解码。开发机测试通过，目标电视及全天稳定性未验收；公共线路可能波动。"
+    },
+    {
+      "id": "cctv5plus",
+      "number": 93,
+      "name": "CCTV-5+ 体育赛事",
+      "group": "央视",
+      "region": "全国",
+      "source": "https://tv.cctv.com/live/cctv5plus/",
+      "aliases": "CCTV5+ 央视体育赛事",
+      "streams": [
+        {
+          "name": "1080p · AAC 主线 · 约8.3Mbps",
+          "url": "http://110.72.84.44:808/hls/14/index.m3u8",
+          "codec": "h264/aac",
+          "checked_at": "2026-11-29T13:42:55.143000+00:00",
+          "discovered_via": "https://raw.githubusercontent.com/best-fan/iptv-sources/main/cn_cctv_status.m3u8"
+        }
+      ],
+      "note": "2026-11-29 增加1080p H.264/AAC主线，抽样8.1–8.3Mbps；画面和台标、直播推进、180秒连续音画解码及发布前重连通过。开发机实测，目标电视与全天稳定性未验收。 起播需等视频参数/关键帧；实测1.31秒出首帧，后续无警告。"
     }
   ],
   "web_channels": [
