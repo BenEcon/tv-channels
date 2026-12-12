@@ -2,7 +2,7 @@
 """Prepare the pinned Google SDK pieces locally (macOS, JDK 11 required)."""
 import hashlib, os, pathlib, urllib.request, zipfile
 
-ROOT = pathlib.Path(__file__).resolve().parents[2] / '.tooling'
+ROOT = pathlib.Path(os.environ.get('TV_SDK_ROOT', str(pathlib.Path(__file__).resolve().parents[3] / '.tooling')))
 PACKAGES = [
     ('build-tools', 'f6d24b187cc6bd534c6c37604205171784ac5621.build-tools_r30.0.3-macosx.zip', '0807cd3f0dbc33c8be7f3d6faa263f6b14b502b7'),
     ('platform-19', 'android-19_r04.zip', '2ff20d89e68f2f5390981342e009db5a2d456aaa'),

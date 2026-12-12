@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="app.publictv.tv" android:versionCode="3" android:versionName="1.1">
+    package="app.publictv.tv" android:versionCode="15" android:versionName="1.13">
     <uses-sdk android:minSdkVersion="19" android:targetSdkVersion="28"/>
     <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
     <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
     <uses-feature android:name="android.software.leanback" android:required="false"/>
-    <application android:label="看电视" android:icon="@mipmap/ic_launcher"
+    <application android:name="app.tv.maintenance.MaintenanceApp" android:label="看电视" android:icon="@mipmap/ic_launcher"
         android:banner="@drawable/tv_banner" android:theme="@android:style/Theme.Holo.NoActionBar"
         android:hardwareAccelerated="false" android:allowBackup="false" android:usesCleartextTraffic="true">
+        <meta-data android:name="tv.maintenance.appId" android:value="public-tv"/>
+        <activity android:name="app.tv.maintenance.MaintenanceActivity" android:exported="false"/>
+        <provider android:name="app.tv.maintenance.UpdateProvider" android:authorities="app.publictv.tv.tvupdate" android:exported="false" android:grantUriPermissions="true"/>
         <activity android:name=".MainActivity" android:screenOrientation="landscape" android:exported="true"
             android:icon="@mipmap/ic_launcher" android:banner="@drawable/tv_banner">
             <intent-filter>
@@ -18,5 +22,7 @@
             </intent-filter>
         </activity>
         <activity android:name=".PlayerActivity" android:screenOrientation="landscape" android:exported="false"/>
+        <activity android:name=".SettingsActivity" android:screenOrientation="landscape" android:exported="false"/>
+        <activity android:name=".ProbeActivity" android:screenOrientation="landscape" android:exported="false"/>
     </application>
 </manifest>

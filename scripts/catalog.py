@@ -43,6 +43,8 @@ def validate(data):
         seen = set()
         for stream in channel["streams"]:
             text(stream,"name",80); url(stream["url"])
+            if "required_audio_mime" in stream:
+                assert stream["required_audio_mime"] == "audio/ac3", "Unsupported audio requirement"
             assert stream["url"] not in seen, "Duplicate stream"
             seen.add(stream["url"])
             for key,value in stream.get("headers",{}).items():

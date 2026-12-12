@@ -25,6 +25,10 @@ class CatalogTest(unittest.TestCase):
     def test_future_app(self):self.reject(lambda d:d.update(min_app_version=999))
     def test_fraction_revision(self):self.reject(lambda d:d.update(revision=1.5))
     def test_alias_type(self):self.reject(lambda d:d["channels"][0].update(aliases=["CCTV"]))
+    def test_audio_requirement(self):
+        self.data["channels"][0]["streams"][0]["required_audio_mime"]="audio/ac3"
+        catalog.validate(self.data)
+        self.reject(lambda d:d["channels"][0]["streams"][0].update(required_audio_mime="video/hevc"))
     def test_old_catalog_without_optional_fields(self):
         self.data.pop("web_channels",None)
         for channel in self.data["channels"]:channel.pop("aliases",None)

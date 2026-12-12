@@ -1,0 +1,16 @@
+
+app.publictv.tv.tests.LiveTvTest:
+Failure in testHlsFallbackLifecycleAndRemote:
+junit.framework.AssertionFailedError: {"position":0,"state":1,"line":0,"frames":0,"absolutePosition":-9223372036854775807,"status":"缓冲超时\n本台线路暂不可用；菜单可重试或打开央视官网。","failed":true}
+	at app.publictv.tv.tests.LiveTvTest.awaitVideo(LiveTvTest.java:81)
+	at app.publictv.tv.tests.LiveTvTest.testHlsFallbackLifecycleAndRemote(LiveTvTest.java:114)
+	at java.lang.reflect.Method.invokeNative(Native Method)
+	at android.test.InstrumentationTestCase.runMethod(InstrumentationTestCase.java:214)
+	at android.test.InstrumentationTestCase.runTest(InstrumentationTestCase.java:199)
+	at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:191)
+	at android.test.AndroidTestRunner.runTest(AndroidTestRunner.java:176)
+	at android.test.InstrumentationTestRunner.onStart(InstrumentationTestRunner.java:554)
+	at android.app.Instrumentation$InstrumentationThread.run(Instrumentation.java:1701)
+INSTRUMENTATION_ABORTED: System has crashed.
+
+NOT PASSED: API19 VM SurfaceView timed out; system service died (DeadObjectException), then Package Manager became unavailable. Task VM stopped. Continuous playback/failover not verified in this run.

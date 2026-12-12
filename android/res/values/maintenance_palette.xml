@@ -1,0 +1,8 @@
+<resources>
+    <color name="maintenance_paper">#152127</color>
+    <color name="maintenance_ink">#EDF5F2</color>
+    <color name="maintenance_muted">#AFC0B9</color>
+    <color name="maintenance_line">#35474E</color>
+    <color name="maintenance_accent">#A4E3CC</color>
+    <color name="maintenance_surface">#253E38</color>
+</resources>

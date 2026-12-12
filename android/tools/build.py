@@ -3,7 +3,8 @@
 import argparse, base64, hashlib, json, os, pathlib, re, secrets, shutil, subprocess, urllib.parse, zipfile, xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-TOOLS = pathlib.Path(os.environ.get('TV_SDK_ROOT', str(ROOT.parent / '.tooling')))
+SHARED = ROOT.parents[1] / 'maintenance/android'
+TOOLS = pathlib.Path(os.environ.get('TV_SDK_ROOT', str(ROOT.parents[1] / '.tooling')))
 BT = TOOLS / 'build-tools/android-11'
 ANDROID = next((TOOLS / 'platform-33').glob('*/android.jar'))
 API19 = TOOLS / 'platform-19/android-4.4.2/android.jar'
@@ -22,6 +23,7 @@ def run(args):
 if BUILD.exists(): shutil.rmtree(BUILD)
 for p in (BUILD, BUILD/'gen', BUILD/'classes', BUILD/'api19-check', BUILD/'dex', DIST): p.mkdir(parents=True, exist_ok=True)
 assets=BUILD/'assets';shutil.copytree(ROOT/'assets',assets)
+shutil.copytree(SHARED/'assets',assets,dirs_exist_ok=True)
 shutil.copyfile(ROOT.parent/'channels.json',assets/'channels.json')
 packages, res_zips, jars, rules = [], [], [], []
 for folder in sorted((pathlib.Path(os.environ.get('TV_DEPS_ROOT', str(ROOT/'deps')))).iterdir()):
@@ -56,7 +58,7 @@ with zipfile.ZipFile(JAVA.parent/'jmods/java.base.jmod') as src, zipfile.ZipFile
         if name.startswith('classes/java/lang/invoke/') and name.endswith('.class'):
             dst.writestr(name[len('classes/'):],src.read(name))
 classpath = os.pathsep.join(str(p) for p in jars+[lambda_stub])
-sources = sorted((ROOT/'src').rglob('*.java')) + sorted((BUILD/'gen').rglob('*.java'))
+sources = sorted((ROOT/'src').rglob('*.java')) + sorted((SHARED/'src').rglob('*.java')) + sorted((BUILD/'gen').rglob('*.java'))
 # Check the application's own calls against the actual Android 4.4 API stubs.
 run([JAVA/'javac','-source','8','-target','8','-encoding','UTF-8','-bootclasspath',API19,
      '-classpath',classpath,'-d',BUILD/'api19-check']+sources)
@@ -65,6 +67,7 @@ with zipfile.ZipFile(BUILD/'app-classes.jar','w',zipfile.ZIP_DEFLATED) as z:
     for f in sorted((BUILD/'classes').rglob('*.class')): z.write(f,f.relative_to(BUILD/'classes'))
 config = BUILD/'r8.pro'
 config.write_text('''-keep class app.publictv.tv.** { *; }
+-keep class app.tv.maintenance.** { *; }
 -keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod
 -dontobfuscate
 -keep class org.conscrypt.** { *; }

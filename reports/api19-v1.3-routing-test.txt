@@ -1,0 +1,2 @@
+NOT RUN TO COMPLETION: after SurfaceView/system-service failure, installing the new test APK reported: Could not access the Package Manager. Is the system running?
+This task VM was stopped. No routing test pass claimed.

@@ -1,0 +1,34 @@
+test_alias_type (test_catalog.CatalogTest.test_alias_type) ... ok
+test_audio_requirement (test_catalog.CatalogTest.test_audio_requirement) ... ok
+test_cookie (test_catalog.CatalogTest.test_cookie) ... ok
+test_credentials (test_catalog.CatalogTest.test_credentials) ... ok
+test_default_catalog (test_catalog.CatalogTest.test_default_catalog) ... ok
+test_duplicate_id (test_catalog.CatalogTest.test_duplicate_id) ... ok
+test_duplicate_official_entry (test_catalog.CatalogTest.test_duplicate_official_entry) ... ok
+test_empty (test_catalog.CatalogTest.test_empty) ... ok
+test_fraction_revision (test_catalog.CatalogTest.test_fraction_revision) ... ok
+test_future_app (test_catalog.CatalogTest.test_future_app) ... ok
+test_header_injection (test_catalog.CatalogTest.test_header_injection) ... ok
+test_m3u_matches_json (test_catalog.CatalogTest.test_m3u_matches_json) ... ok
+test_non_http (test_catalog.CatalogTest.test_non_http) ... ok
+test_official_entry (test_catalog.CatalogTest.test_official_entry) ... ok
+test_old_catalog_without_optional_fields (test_catalog.CatalogTest.test_old_catalog_without_optional_fields) ... ok
+test_unofficial_entry (test_catalog.CatalogTest.test_unofficial_entry) ... ok
+test_install_is_idempotent (test_catalog_mirror.CatalogMirrorTest.test_install_is_idempotent) ... ok
+test_monotonic_and_immutable_revision (test_catalog_mirror.CatalogMirrorTest.test_monotonic_and_immutable_revision) ... ok
+test_nginx_failure_restores_previous_catalog_and_config (test_catalog_mirror.CatalogMirrorTest.test_nginx_failure_restores_previous_catalog_and_config) ... ok
+test_line_capability_and_catalog_revision (test_playback_health.PlaybackHealthTests.test_line_capability_and_catalog_revision) ... ok
+test_stall_decisions (test_playback_health.PlaybackHealthTests.test_stall_decisions) ... PlaybackHealth: startup, transients, repeated/long stalls, expiry and reset PASS
+ok
+test_update_source_selection_and_migration (test_playback_health.PlaybackHealthTests.test_update_source_selection_and_migration) ... PASS source migration, isolated selection and GitHub fallback
+ok
+test_ended_recording_is_not_live (test_streams.LiveCheckTest.test_ended_recording_is_not_live) ... ok
+test_frozen_media_is_not_live (test_streams.LiveCheckTest.test_frozen_media_is_not_live) ... ok
+test_live_advances (test_streams.LiveCheckTest.test_live_advances) ... ok
+test_non_hls_recheck_fails (test_streams.LiveCheckTest.test_non_hls_recheck_fails) ... ok
+test_token_change_alone_does_not_prove_live (test_streams.LiveCheckTest.test_token_change_alone_does_not_prove_live) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 3.361s
+
+OK

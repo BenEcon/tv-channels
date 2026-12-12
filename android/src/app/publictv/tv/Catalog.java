@@ -33,11 +33,15 @@ public final class Catalog {
         return (String) raw;
     }
     public static final class Stream {
-        public final String name, url;
+        public final String name, url, requiredAudioMime;
         public final Map<String,String> headers;
         Stream(JSONObject value) throws Exception {
             name = text(value, "name", 80);
             url = url(value.getString("url"), false);
+            requiredAudioMime = value.has("required_audio_mime")
+                    ? text(value, "required_audio_mime", 40) : "";
+            if (!requiredAudioMime.isEmpty() && !"audio/ac3".equals(requiredAudioMime))
+                throw new IllegalArgumentException("不支持的线路音频要求");
             Map<String,String> h = new HashMap<String,String>();
             JSONObject raw = value.optJSONObject("headers");
             if (value.has("headers") && raw == null) throw new IllegalArgumentException("请求头必须是对象");
@@ -118,7 +122,7 @@ public final class Catalog {
     }
     public Channel find(String id) {
         for (Channel c : channels) if (c.id.equals(id)) return c;
-        return channels.get(0);
+        return null;
     }
     static String text(JSONObject o, String key, int max) throws Exception {
         Object raw = o.get(key);

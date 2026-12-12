@@ -13,3 +13,11 @@
 -keep class com.google.android.exoplayer2.source.SinglePeriodTimeline { *; }
 -keep class com.google.android.exoplayer2.PlaylistTimeline { *; }
 -keep class com.google.android.exoplayer2.AbstractConcatenatedTimeline { *; }
+-keepclassmembers class com.google.android.exoplayer2.DefaultLoadControl {
+    public *** getAllocator(...);
+}
+-keepclassmembers class com.google.android.exoplayer2.upstream.DefaultAllocator {
+    public *** allocate(...);
+    public *** release(...);
+    public *** getTotalBytesAllocated(...);
+}

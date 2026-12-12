@@ -23,12 +23,14 @@ public final class MainActivity extends Activity {
     private final Handler main = new Handler();
     private final ExecutorService worker = Executors.newSingleThreadExecutor();
     private boolean updating, destroyed;
+    private boolean resumeLastOnLaunch;
     private ChannelAdapter adapter;
 
     @Override public void onCreate(Bundle state) {
         super.onCreate(state);
         getWindow().setFlags(1024, 1024);
         store = new CatalogStore(this);
+        resumeLastOnLaunch = state == null;
         if (state != null) { group = state.getString("group", "全部频道"); query = state.getString("query", ""); selectedId=state.getString("selected",""); }
         buildUi();
         try { catalog = store.load(); navigation(); refresh(); }
@@ -36,9 +38,18 @@ public final class MainActivity extends Activity {
     }
     @Override protected void onResume() {
         super.onResume();
-        if (catalog != null) refresh();
-        long elapsed = System.currentTimeMillis() - store.prefs().getLong("checked_at", 0);
-        if (store.prefs().getBoolean("auto_update", true) && (elapsed < 0 || elapsed > 12 * 60 * 60 * 1000L)) update();
+        boolean openLast = resumeLastOnLaunch;
+        resumeLastOnLaunch = false;
+        try {
+            catalog = store.load();
+            Catalog.Channel last = lastChannel();
+            if (openLast && last != null) selectedId = last.id;
+            navigation();
+            refresh();
+            if (openLast && last != null) play(last.id);
+        }
+        catch(Exception e){footer.setText("频道库无法读取："+e.getMessage());}
+        if (store.automaticUpdateDue()) update();
     }
     private int dp(int n) { return TvUi.dp(this,n); }
     private void buildUi() {
@@ -130,7 +141,10 @@ public final class MainActivity extends Activity {
     private void navigation() {
         navigation.removeAllViews();
         resumeButton = TvUi.button(this,"继续观看");
-        resumeButton.setOnClickListener(v -> play(store.prefs().getString("last_channel",catalog.channels.get(0).id)));
+        resumeButton.setOnClickListener(v -> {
+            Catalog.Channel last = lastChannel();
+            if (last != null) play(last.id);
+        });
         addNav(resumeButton);
         Button official=TvUi.button(this,"央视官网 ↗");
         official.setOnClickListener(v -> officialChannels(""));
@@ -170,7 +184,7 @@ public final class MainActivity extends Activity {
         }
         heading.setText((query.isEmpty()?group:"搜索："+query)+"  ·  "+visible.size()+" 台");
         clearButton.setVisibility(query.isEmpty()?View.GONE:View.VISIBLE);
-        resumeButton.setEnabled(store.prefs().contains("last_channel"));
+        resumeButton.setEnabled(lastChannel() != null);
         resumeButton.setAlpha(resumeButton.isEnabled()?1f:.4f);
         summary.setText(catalog.channels.size()+" 个直播频道  ·  "+catalog.webChannels.size()+" 个央视官网入口");
         empty.setText("我的收藏".equals(group)?"还没有收藏\n选中频道，长按确定即可收藏":"没有匹配频道\n试试频道名称、省份或编号");
@@ -189,6 +203,10 @@ public final class MainActivity extends Activity {
     private void play(String id) {
         if (catalog != null) startActivity(new Intent(this,PlayerActivity.class).putExtra("channel",id));
     }
+    private Catalog.Channel lastChannel() {
+        String id = store.prefs().getString("last_channel", "");
+        return catalog.find(id);
+    }
     private void officialChannels(String search) {
         ArrayList<Catalog.WebChannel> matches=new ArrayList<Catalog.WebChannel>();
         String needle=search.toLowerCase(Locale.ROOT).replace("-","").replace(" ","");
@@ -197,27 +215,27 @@ public final class MainActivity extends Activity {
         if(matches.isEmpty()) return;
         String[] names=new String[matches.size()];
         for(int i=0;i<names.length;i++) names[i]=matches.get(i).name+"  · 官网 ↗";
-        new AlertDialog.Builder(this).setTitle("央视官网 · 浏览器观看")
-                .setItems(names,(d,w) -> openOfficial(matches.get(w))).setNegativeButton("返回",null).show();
+        TvUi.show(this,new AlertDialog.Builder(this).setTitle("央视官网 · 浏览器观看")
+                .setItems(names,(d,w) -> openOfficial(matches.get(w))).setNegativeButton("返回",null));
     }
     private void openOfficial(Catalog.WebChannel c) {
-        new AlertDialog.Builder(this).setTitle(c.name+" · 官方网页")
+        TvUi.show(this,new AlertDialog.Builder(this).setTitle(c.name+" · 官方网页")
                 .setMessage("将用系统浏览器打开央视官网直播页。\nAndroid 4.4 的旧浏览器可能无法播放。\n\n"+c.url)
                 .setPositiveButton("打开官网",(d,w) -> {
                     try {startActivity(new Intent(Intent.ACTION_VIEW,Uri.parse(c.url)).addCategory(Intent.CATEGORY_BROWSABLE));}
                     catch(ActivityNotFoundException e) {
-                        new AlertDialog.Builder(this).setTitle("未找到浏览器")
-                                .setMessage("可在手机或电脑打开：\n"+c.url).setPositiveButton("知道了",null).show();
+                        TvUi.show(this,new AlertDialog.Builder(this).setTitle("未找到浏览器")
+                                .setMessage("可在手机或电脑打开：\n"+c.url).setPositiveButton("知道了",null));
                     }
                 }).setNeutralButton("复制网址",(d,w) -> {
                     ((android.content.ClipboardManager)getSystemService(CLIPBOARD_SERVICE))
                             .setPrimaryClip(ClipData.newPlainText(c.name,c.url));
                     Toast.makeText(this,"官网网址已复制",Toast.LENGTH_SHORT).show();
-                }).setNegativeButton("返回",null).show();
+                }).setNegativeButton("返回",null));
     }
     private void update() {
         if (updating) return;
-        updating=true; updateButton.setEnabled(false); footer.setText("正在从 GitHub 更新频道库…");
+        updating=true; updateButton.setEnabled(false); footer.setText("正在从"+store.sourceName()+"更新频道库…");
         worker.execute(() -> {
             String message; Catalog loaded=null;
             try { boolean changed=store.update(); loaded=store.load(); message=changed?"频道库已更新":"已是当前可用版本"; }
@@ -239,37 +257,17 @@ public final class MainActivity extends Activity {
     }
     private void search() {
         final EditText input = new EditText(this); input.setSingleLine(); input.setText(query);
+        TvUi.edit(input);
         input.setHint("如：中央一台、浙江、频道编号");
-        new AlertDialog.Builder(this).setTitle("搜索频道").setView(input)
+        TvUi.show(this,new AlertDialog.Builder(this).setTitle("搜索频道").setView(input)
                 .setPositiveButton("搜索",(d,w) -> {
                     query=input.getText().toString().trim(); group="全部频道"; selectedId=""; refresh(); grid.requestFocus();
                     if(visible.isEmpty()&&!query.isEmpty()) officialChannels(query);
                 })
-                .setNegativeButton("取消",null).show();
+                .setNegativeButton("取消",null));
     }
     private void settings() {
-        final String[] labels={"自动更新："+(store.prefs().getBoolean("auto_update",true)?"已开启":"已关闭"),
-                "修改频道库地址","恢复 GitHub 默认地址","关于与来源"};
-        new AlertDialog.Builder(this).setTitle("设置").setItems(labels,(d,w) -> {
-            if ((w==1 || w==2) && updating) { Toast.makeText(this,"请等待本次更新结束",Toast.LENGTH_SHORT).show(); return; }
-            if (w==0) { store.prefs().edit().putBoolean("auto_update",!store.prefs().getBoolean("auto_update",true)).apply(); settings(); }
-            if (w==1) editSource();
-            if (w==2) { store.prefs().edit().remove("catalog_url").apply(); update(); }
-            if (w==3) new AlertDialog.Builder(this).setTitle("看电视 1.1 · Android 4.4+")
-                    .setMessage("频道维护：github.com/BenEcon/tv-channels\n\n首次安装带有默认频道库；每12小时在打开应用时检查更新，也可手动更新。频道库更新不升级APK。\n\n播放时菜单 → 频道信息，可查看来源。节目、地区、网络和电视解码能力可能影响播放。")
-                    .setPositiveButton("知道了",null).show();
-        }).show();
-    }
-    private void editSource() {
-        if (updating) { Toast.makeText(this,"请等待本次更新结束",Toast.LENGTH_SHORT).show(); return; }
-        EditText input=new EditText(this); input.setSingleLine(); input.setText(store.prefs().getString("catalog_url",CatalogStore.DEFAULT_URL));
-        final AlertDialog dialog=new AlertDialog.Builder(this).setTitle("HTTPS 频道库地址")
-                .setView(input).setPositiveButton("保存并更新",null).setNegativeButton("取消",null).create();
-        dialog.setOnShowListener(d -> dialog.getButton(-1).setOnClickListener(v -> {
-            try { String url=Catalog.url(input.getText().toString().trim(),true);
-                store.prefs().edit().putString("catalog_url",url).apply(); dialog.dismiss(); update();
-            } catch(Exception e) { input.setError(e.getMessage()); }
-        })); dialog.show();
+        SettingsActivity.open(this);
     }
     @Override protected void onSaveInstanceState(Bundle state) {
         super.onSaveInstanceState(state); state.putString("group",group); state.putString("query",query); state.putString("selected",selectedId);

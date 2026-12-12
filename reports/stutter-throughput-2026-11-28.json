@@ -1,0 +1,64 @@
+{
+  "checked_on": "2026-11-28",
+  "method": "Serial full MPEG-TS downloads; duration/codec from ffprobe; local network only. Not a TV playback certification.",
+  "samples": [
+    {
+      "channel": "CCTV-1",
+      "line": 1,
+      "resolution": "1920x1080",
+      "codec": "h264/mp2",
+      "media_seconds": [
+        5.064,
+        5.072,
+        5.072
+      ],
+      "bytes": [
+        5306676,
+        5417408,
+        5365332
+      ],
+      "download_seconds": [
+        20.354952,
+        20.260657,
+        20.600411
+      ],
+      "mbps": [
+        8.38,
+        8.54,
+        8.46
+      ]
+    },
+    {
+      "channel": "CCTV-5",
+      "line": 1,
+      "resolution": "1920x1080",
+      "codec": "h264/aac",
+      "media_seconds": 6.042777,
+      "bytes": 6190840,
+      "download_seconds": 16.685888,
+      "mbps": 8.2,
+      "subsequent_downloads": "2 of 2 exceeded 22-second deadline"
+    },
+    {
+      "channel": "CCTV-5",
+      "line": 2,
+      "downloads": "3 of 3 exceeded 22-second deadline",
+      "partial_bytes": [
+        1625521,
+        770161,
+        629041
+      ]
+    },
+    {
+      "channel": "CGTN",
+      "line": 1,
+      "resolution": "1280x720",
+      "codec": "h264/aac",
+      "media_seconds": 4.0,
+      "bytes": 1166540,
+      "download_seconds": 0.550663,
+      "mbps": 2.33,
+      "limitation": "One complete measured sample; next ffprobe timed out locally"
+    }
+  ]
+}
