@@ -1,4 +1,5 @@
 package app.publictv.tv;
+import app.tv.maintenance.FaultSync;
 
 import android.app.*;
 import android.content.*;
@@ -267,7 +268,7 @@ public final class PlayerActivity extends Activity {
                     String reason=error.errorCode>=4000 && error.errorCode<5000
                             ? "电视解码器无法播放此格式，请换频道或线路"
                             : "播放失败 · "+error.getErrorCodeName();
-                    fail(reason);
+                    fail(reason,error.errorCode);
                 }
             }
             public void onVideoSizeChanged(VideoSize size) {
@@ -348,7 +349,8 @@ public final class PlayerActivity extends Activity {
         main.postDelayed(start,1000);
         return true;
     }
-    private void fail(String reason) {
+    private void fail(String reason) { fail(reason,0); }
+    private void fail(String reason,int errorCode) {
         if (failed || switching || !foreground) return;
         switching=true; bufferingSince=0;
         lastFailure=reason;
@@ -359,6 +361,7 @@ public final class PlayerActivity extends Activity {
             line=next; show(reason+"，尝试 "+lineName()+"…");
             main.removeCallbacks(start); main.postDelayed(start,350); return;
         }
+        FaultSync.record(this,FaultSync.Area.LIVE,errorCode==0?FaultSync.Reason.OTHER:FaultSync.Reason.EXO,errorCode);
         failed=true; switching=false; main.removeCallbacks(hide);
         hint.setText(huaweiS65 ? "确定重试 · 左右换线 · 上下换台 · 长按确定 打开播放菜单"
                 : "确定重试 · 左右换线 · 上下换台 · 菜单 本机线路检测");
